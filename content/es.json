@@ -1,0 +1,104 @@
+{
+  "brand": "StillTwin",
+  "language": "Idioma",
+  "titles": [
+    "Soporte",
+    "Política de privacidad",
+    "Condiciones de uso"
+  ],
+  "updated": "Actualizado el 24 de diciembre de 2026",
+  "email": "Contactar por correo",
+  "help": "Indica las versiones de la app y de iOS y los pasos para reproducir el problema. No envíes contraseñas ni archivos privados.",
+  "choices": "Opciones de privacidad",
+  "top": "Volver arriba",
+  "support": [
+    [
+      "Ayuda de StillTwin",
+      "Antes de hacer una foto o grabar un vídeo, elige dónde guardarlo."
+    ],
+    [
+      "¿Dónde se guardan mis capturas?",
+      "Toca el destino en la parte superior. Por omisión, Ambas bibliotecas guarda una copia privada y otra en Fotos. Solo privada omite Fotos. Solo Fotos omite la biblioteca privada. La cámara recuerda tu elección."
+    ],
+    [
+      "¿Puedo borrar la copia de Fotos?",
+      "Desbloquea StillTwin y comprueba que la foto se abre o que el vídeo se reproduce completo. El archivo privado ya guardado es independiente. Eliminar en Fotos puede afectar a otros dispositivos con Fotos en iCloud. Guarda los archivos importantes en otro dispositivo."
+    ],
+    [
+      "¿Cómo importo y exporto?",
+      "En la biblioteca desbloqueada, toca + y elige fotos o vídeos. Los originales siguen en Fotos. Las Live Photos se importan como imágenes fijas. Puede ser necesario descargar el contenido de iCloud. Abre un archivo o usa Seleccionar y toca Guardar en Fotos. Pueden aparecer duplicados."
+    ],
+    [
+      "¿Qué hago si falla el guardado?",
+      "Comprueba el espacio y el permiso para añadir elementos a Fotos en Ajustes. Si solo se guardó la copia privada, puedes volver a exportarla. Si no conoces el resultado, revisa Fotos primero."
+    ],
+    [
+      "He olvidado la contraseña",
+      "Si ya activaste Face ID y funciona, abre la biblioteca y toca el engranaje para cambiar la contraseña. El código del iPhone no la desbloquea directamente. Sin ninguno de los dos métodos, no podemos recuperar el acceso. No elimines la app."
+    ],
+    [
+      "¿Qué ocurre al llegar a 20 elementos?",
+      "Las fotos y los vídeos cuentan juntos. Ver y exportar sigue siendo gratis. Puedes eliminar un elemento privado para liberar un espacio o comprar StillTwin Pro una sola vez para quitar el límite. Necesitas espacio en el dispositivo. Toca el indicador de uso y Restaurar compra con la cuenta de Apple original. Los archivos no se restauran."
+    ]
+  ],
+  "privacy": [
+    [
+      "Política de privacidad",
+      "StillTwin procesa los archivos en tu iPhone. El desarrollador RobinCoderZhao no recibe la biblioteca privada, la contraseña ni los datos faciales a través de la app."
+    ],
+    [
+      "Archivos y permisos",
+      "La cámara permite hacer fotos y vídeos. Sin acceso al micrófono, los vídeos se graban sin sonido. El selector del sistema comparte solo los elementos elegidos. Se solicita permiso para añadir elementos a Fotos cuando hace falta. La app no pide la ubicación. Los archivos importados pueden conservar datos de ubicación y captura al exportarlos."
+    ],
+    [
+      "Almacenamiento y acceso",
+      "Los archivos privados, las miniaturas y los metadatos se cifran en el dispositivo. El llavero de iOS protege las credenciales. Face ID es opcional. iOS realiza la verificación sin entregar la plantilla facial a la app. La biblioteca se bloquea al volver a la cámara, salir de la app o bloquear el dispositivo."
+    ],
+    [
+      "Conservación y eliminación",
+      "Los elementos privados se conservan hasta que los elimines o borres la app. La carpeta privada se excluye de las copias de seguridad del dispositivo. Los archivos temporales de captura, importación, reproducción y exportación se eliminan tras el uso o al abrir de nuevo la app tras una interrupción. Algunas entradas del llavero pueden permanecer al borrar la app."
+    ],
+    [
+      "Tus opciones",
+      "Gestiona los permisos de cámara, micrófono, Fotos y Face ID en Ajustes. Cambia la contraseña o desactiva Face ID en los ajustes de la biblioteca. Usa Seleccionar para exportar o eliminar archivos definitivamente. Las copias en Fotos, Eliminado y Fotos en iCloud se gestionan por separado y no están protegidas por el bloqueo de StillTwin."
+    ],
+    [
+      "Compras y datos compartidos",
+      "No hay cuenta de StillTwin, publicidad, analítica de terceros ni seguimiento entre apps. La app no sube tu biblioteca a servidores del desarrollador, no vende tus archivos ni los comparte con anunciantes. Apple gestiona el pago. La app comprueba el acceso Pro mediante transacciones verificadas por StoreKit. El desarrollador no recibe datos de tarjeta."
+    ],
+    [
+      "Correo y sitio web",
+      "Usamos tu dirección, mensaje y adjuntos para atenderte y solo los conservamos mientras sea necesario para responder o cumplir obligaciones legales. Solicita acceso, rectificación o eliminación por correo. GitHub Pages aloja el sitio y registra las IP por seguridad. No añadimos analítica ni cookies de seguimiento."
+    ],
+    [
+      "Cambios y consultas",
+      "Las revisiones se publican aquí con la fecha actualizada. Para consultas de privacidad, escribe al desarrollador. No podemos acceder a tus archivos ni eliminarlos a distancia."
+    ]
+  ],
+  "terms": [
+    [
+      "Condiciones de uso",
+      "Estas condiciones describen el uso de StillTwin para iPhone. El contrato de licencia estándar de Apple rige la licencia de la app en el App Store. Estas condiciones no lo sustituyen ni limitan los derechos obligatorios del consumidor."
+    ],
+    [
+      "Tus archivos y tu responsabilidad",
+      "Conservas tus derechos sobre las fotos y vídeos. Captura, importa y comparte solo contenido autorizado. Respeta la privacidad, obtén los consentimientos necesarios y cumple la legislación aplicable."
+    ],
+    [
+      "Destino de los archivos",
+      "Comprueba el destino antes de grabar. Las copias en Fotos pueden verse fuera de StillTwin y sincronizarse con iCloud. Verifica la copia privada antes de eliminar un original. Dos copias en el mismo iPhone no cubren la pérdida del dispositivo."
+    ],
+    [
+      "Acceso y copias",
+      "Protege tu contraseña. Exporta los archivos importantes antes de borrar la app, cambiar de teléfono o volver a configurar Face ID. El desarrollador no puede recuperar la contraseña ni descifrar tu biblioteca. El espacio, formato y permisos pueden afectar al guardado y la reproducción."
+    ],
+    [
+      "Acceso gratuito y Pro",
+      "Puedes conservar hasta 20 elementos privados gratis. StillTwin Pro elimina ese límite mediante un pago único al precio indicado por Apple. No incluye suscripción, espacio adicional ni almacenamiento en la nube. Apple gestiona los pagos y las solicitudes de reembolso."
+    ],
+    [
+      "Restaurar compras",
+      "Usa la cuenta de Apple de la compra para restaurar el acceso Pro vigente. No se recuperan archivos. Si se revoca o reembolsa la compra, el límite gratuito vuelve a aplicarse a las nuevas incorporaciones. Tras desbloquear, puedes seguir viendo, exportando o eliminando lo ya guardado."
+    ]
+  ]
+}

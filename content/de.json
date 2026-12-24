@@ -1,0 +1,104 @@
+{
+  "brand": "StillTwin",
+  "language": "Sprache",
+  "titles": [
+    "Support",
+    "Datenschutz",
+    "Nutzungsbedingungen"
+  ],
+  "updated": "Stand 24. Dezember 2026",
+  "email": "Support kontaktieren",
+  "help": "Nenne bitte die App- und iOS-Version sowie die Schritte zum Problem. Sende keine Passwörter, privaten Fotos oder Videos.",
+  "choices": "Datenschutzoptionen",
+  "top": "Nach oben",
+  "support": [
+    [
+      "StillTwin Support",
+      "Wähle vor der Aufnahme aus, wo deine Fotos und Videos gespeichert werden."
+    ],
+    [
+      "Wo landen meine Aufnahmen?",
+      "Tippe über dem Sucher auf den Speicherort. Standardmäßig wird je eine Kopie in „Fotos“ und in der privaten Mediathek gespeichert. „Nur privat“ überspringt „Fotos“. „Nur Fotos“ erstellt keine private Kopie. Die Kamera merkt sich die Auswahl."
+    ],
+    [
+      "Kann ich die Kopie in „Fotos“ löschen?",
+      "Entsperre zuerst StillTwin und prüfe, ob sich das Bild öffnen oder das Video vollständig abspielen lässt. Eine erfolgreich gesicherte private Datei bleibt unabhängig. Das Löschen in „Fotos“ kann sich über iCloud-Fotos auf weitere Geräte auswirken. Sichere wichtige Dateien zusätzlich auf einem anderen Gerät."
+    ],
+    [
+      "Wie importiere und exportiere ich?",
+      "Tippe in der entsperrten Mediathek auf + und wähle Fotos und Videos aus. Die Originale bleiben in „Fotos“. Live Photos werden als Standbilder importiert. Manchmal ist ein Download aus iCloud nötig. Öffne eine Datei oder tippe auf „Auswählen“ und dann auf „In Fotos sichern“. Duplikate sind möglich."
+    ],
+    [
+      "Was tun, wenn das Sichern fehlschlägt?",
+      "Prüfe den freien Speicherplatz und die Berechtigung zum Hinzufügen zu „Fotos“ in den iOS-Einstellungen. Ist nur die private Kopie gesichert, kannst du sie erneut exportieren. Prüfe im Zweifel zuerst „Fotos“."
+    ],
+    [
+      "Passwort vergessen?",
+      "Wenn die zuvor eingerichtete Face ID funktioniert, entsperre die Mediathek und ändere das Passwort über das Zahnradsymbol. Der iPhone-Code allein reicht nicht aus. Ohne beide Methoden kann der Support den Zugang nicht wiederherstellen. Lösche die App nicht."
+    ],
+    [
+      "Was passiert bei 20 Einträgen?",
+      "Fotos und Videos zählen zusammen. Ansehen und Export bleiben kostenlos. Lösche einen privaten Eintrag oder hebe das Limit durch den einmaligen Kauf von StillTwin Pro auf. Freier Gerätespeicher bleibt erforderlich. Tippe auf die Belegungsanzeige und dann auf „Kauf wiederherstellen“. Mit dem ursprünglichen Apple Account erhältst du Pro zurück, aber keine Dateien."
+    ]
+  ],
+  "privacy": [
+    [
+      "Datenschutzerklärung",
+      "StillTwin verarbeitet Medien auf deinem iPhone. Der Entwickler RobinCoderZhao erhält über die App weder deine private Mediathek noch dein Passwort oder Gesichtsdaten."
+    ],
+    [
+      "Medien und Berechtigungen",
+      "Die Kamera dient der Aufnahme und das Mikrofon der Tonaufzeichnung. Ohne Mikrofonzugriff entstehen stumme Videos. Die Systemauswahl übergibt nur ausgewählte Dateien. Die App fragt bei Bedarf nach der Berechtigung zum Hinzufügen zu „Fotos“. Sie fordert keinen Standortzugriff an. Standort und Aufnahmezeit importierter Dateien können beim Export erhalten bleiben."
+    ],
+    [
+      "Speicherung und Zugriff",
+      "Private Dateien, Vorschaubilder und Metadaten werden lokal verschlüsselt. Der iOS-Schlüsselbund schützt die Zugangsdaten. Face ID ist optional. iOS prüft die Identität, ohne die Gesichtsvorlage an die App zu übergeben. Beim Wechsel zur Kamera, Verlassen der App oder Sperren des Geräts wird die Mediathek wieder gesperrt."
+    ],
+    [
+      "Aufbewahrung und Löschung",
+      "Private Einträge bleiben erhalten, bis du sie oder die App löschst. Der private Ordner ist von Gerätesicherungen ausgeschlossen. Temporäre Dateien für Aufnahme, Import, Wiedergabe und Export werden nach der Nutzung oder nach einer Unterbrechung beim nächsten Start entfernt. Schlüsselbundeinträge können nach dem Löschen der App bestehen bleiben."
+    ],
+    [
+      "Deine Optionen",
+      "Verwalte Kamera, Mikrofon, Fotos und Face ID in den iOS-Einstellungen. In der Mediathek kannst du das Passwort ändern oder Face ID deaktivieren. Mit „Auswählen“ kannst du private Dateien exportieren oder endgültig löschen. Kopien in „Fotos“, „Zuletzt gelöscht“ und iCloud-Fotos verwaltest du gesondert. Die StillTwin-Sperre schützt diese Kopien nicht."
+    ],
+    [
+      "Käufe und Weitergabe",
+      "Es gibt kein StillTwin-Konto, keine Werbung, keine Analyse durch Dritte und kein App-übergreifendes Tracking. Die App überträgt die Mediathek nicht an den Entwickler, verkauft keine Dateien und gibt sie nicht an Werbetreibende weiter. Apple wickelt Zahlungen ab. Die App prüft den Pro-Zugriff anhand verifizierter StoreKit-Transaktionen. Der Entwickler erhält keine Kartendaten."
+    ],
+    [
+      "E-Mail und Website",
+      "Bei Anfragen verwenden wir die E-Mail-Adresse, Nachricht und Anhänge zur Bearbeitung. Wir speichern sie nur so lange, wie es für die Antwort oder gesetzliche Pflichten nötig ist. Auskunft, Korrektur oder Löschung kannst du per E-Mail anfordern. GitHub Pages hostet die Website und protokolliert IP-Adressen zu Sicherheitszwecken. Wir setzen keine Analysewerkzeuge oder Tracking-Cookies ein."
+    ],
+    [
+      "Änderungen und Kontakt",
+      "Änderungen erscheinen hier mit aktualisiertem Datum. Bei Datenschutzfragen erreichst du den Entwickler unten. Ein Fernzugriff auf deine lokalen Dateien oder deren Fernlöschung ist uns nicht möglich."
+    ]
+  ],
+  "terms": [
+    [
+      "Nutzungsbedingungen",
+      "Diese Bedingungen erläutern StillTwin für iPhone. Für die App-Store-Lizenz gilt die Standardlizenzvereinbarung von Apple. Diese Bedingungen ersetzen sie nicht und schränken zwingende Verbraucherrechte nicht ein."
+    ],
+    [
+      "Inhalte und Verantwortung",
+      "Du behältst deine Rechte an deinen Fotos und Videos. Nimm nur Inhalte auf, die du aufnehmen darfst. Achte auch beim Import und Teilen auf die Privatsphäre anderer, erforderliche Einwilligungen und geltendes Recht."
+    ],
+    [
+      "Speicherort",
+      "Prüfe vor jeder Aufnahme den Speicherort. Kopien in „Fotos“ können außerhalb der App angezeigt und über iCloud synchronisiert werden. Prüfe die private Kopie, bevor du das Original löschst. Zwei Kopien auf demselben Gerät schützen nicht vor Geräteverlust."
+    ],
+    [
+      "Zugang und Sicherung",
+      "Schütze dein Passwort und exportiere wichtige Dateien, bevor du die App löschst, das Gerät wechselst oder Face ID neu einrichtest. Der Entwickler kann das Passwort nicht wiederherstellen oder die Mediathek entschlüsseln. Speicherplatz, Format und Berechtigungen können Speicherung und Wiedergabe beeinflussen."
+    ],
+    [
+      "Kostenlose Nutzung und Pro",
+      "Bis zu 20 private Einträge sind kostenlos. Ein einmaliger Kauf von StillTwin Pro zum angezeigten Apple-Preis hebt das Limit auf. Es gibt kein Abonnement, keinen zusätzlichen Gerätespeicher und keinen Cloud-Speicher. Apple bearbeitet Zahlungen und Erstattungsanträge."
+    ],
+    [
+      "Käufe wiederherstellen",
+      "Mit dem ursprünglichen Apple Account kannst du einen gültigen Pro-Zugang wiederherstellen. Dateien werden dadurch nicht wiederhergestellt. Nach Widerruf oder Erstattung gilt das kostenlose Limit für neue Einträge. Vorhandene Dateien kannst du nach dem Entsperren weiterhin ansehen, exportieren und löschen."
+    ]
+  ]
+}
