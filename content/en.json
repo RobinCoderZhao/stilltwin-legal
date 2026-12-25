@@ -34,7 +34,7 @@
     ],
     [
       "I forgot my password. What can I do?",
-      "Before you set a password, photos and videos can already be saved privately. If Face ID was available for the first private capture, the enrolled face is required to finish setting up that library. Set your password on the first visit. Back up important files before changing Face ID. If Face ID was already enabled and still works, unlock the library and use the gear button to change your password. Your iPhone passcode cannot unlock the library. Without either method, support cannot recover it. Do not delete the app to troubleshoot."
+      "Before you set a password, photos and videos can already be saved privately. If Face ID was available for the first private capture, the enrolled face is required to finish setting up that library. Set your password on the first visit. Back up important files before changing Face ID. If Face ID was already enabled and still works, unlock the library and use the gear button to change your password. Your device passcode cannot unlock the library. Without either method, support cannot recover it. Do not delete the app to troubleshoot."
     ],
     [
       "What happens at 20 items?",
@@ -44,7 +44,7 @@
   "privacy": [
     [
       "Privacy policy",
-      "StowCam processes your media on your iPhone. The developer, RobinCoderZhao, does not receive your private library, password or face data through the app."
+      "StowCam processes your media on your iPhone or iPad. The developer, RobinCoderZhao, does not receive your private library, password or face data through the app."
     ],
     [
       "Media and permissions",
@@ -78,7 +78,7 @@
   "terms": [
     [
       "Terms of use",
-      "These terms explain how StowCam works on iPhone. The Apple Standard EULA governs the App Store software license. These terms do not replace it or limit mandatory consumer rights."
+      "These terms explain how StowCam works on iPhone and iPad. The Apple Standard EULA governs the App Store software license. These terms do not replace it or limit mandatory consumer rights."
     ],
     [
       "Your media and responsibilities",

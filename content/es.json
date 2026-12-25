@@ -34,7 +34,7 @@
     ],
     [
       "He olvidado la contraseña",
-      "Puedes guardar archivos privados antes de crear una contraseña. Si Face ID estaba disponible en la primera captura privada, se necesita el rostro registrado entonces para completar la configuración. Crea una contraseña al abrir la biblioteca por primera vez y haz una copia antes de cambiar Face ID. Si ya activaste Face ID y funciona, abre la biblioteca y toca el engranaje para cambiar la contraseña. El código del iPhone no la desbloquea directamente. Sin ninguno de los dos métodos, no podemos recuperar el acceso. No elimines la app."
+      "Puedes guardar archivos privados antes de crear una contraseña. Si Face ID estaba disponible en la primera captura privada, se necesita el rostro registrado entonces para completar la configuración. Crea una contraseña al abrir la biblioteca por primera vez y haz una copia antes de cambiar Face ID. Si ya activaste Face ID y funciona, abre la biblioteca y toca el engranaje para cambiar la contraseña. El código del dispositivo no la desbloquea directamente. Sin ninguno de los dos métodos, no podemos recuperar el acceso. No elimines la app."
     ],
     [
       "¿Qué ocurre al llegar a 20 elementos?",
@@ -44,7 +44,7 @@
   "privacy": [
     [
       "Política de privacidad",
-      "StowCam procesa los archivos en tu iPhone. El desarrollador RobinCoderZhao no recibe la biblioteca privada, la contraseña ni los datos faciales a través de la app."
+      "StowCam procesa los archivos en tu iPhone o iPad. El desarrollador RobinCoderZhao no recibe la biblioteca privada, la contraseña ni los datos faciales a través de la app."
     ],
     [
       "Archivos y permisos",
@@ -78,7 +78,7 @@
   "terms": [
     [
       "Condiciones de uso",
-      "Estas condiciones describen el uso de StowCam para iPhone. El contrato de licencia estándar de Apple rige la licencia de la app en el App Store. Estas condiciones no lo sustituyen ni limitan los derechos obligatorios del consumidor."
+      "Estas condiciones describen el uso de StowCam para iPhone y iPad. El contrato de licencia estándar de Apple rige la licencia de la app en el App Store. Estas condiciones no lo sustituyen ni limitan los derechos obligatorios del consumidor."
     ],
     [
       "Tus archivos y tu responsabilidad",
@@ -86,7 +86,7 @@
     ],
     [
       "Destino de los archivos",
-      "Comprueba el destino antes de grabar. Las copias en Fotos pueden verse fuera de StowCam y sincronizarse con iCloud. Verifica la copia privada antes de eliminar un original. Dos copias en el mismo iPhone no cubren la pérdida del dispositivo."
+      "Comprueba el destino antes de grabar. Las copias en Fotos pueden verse fuera de StowCam y sincronizarse con iCloud. Verifica la copia privada antes de eliminar un original. Dos copias en el mismo dispositivo no cubren la pérdida del dispositivo."
     ],
     [
       "Acceso y copias",

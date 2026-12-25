@@ -34,7 +34,7 @@
     ],
     [
       "J’ai oublié mon mot de passe",
-      "Des fichiers privés peuvent être enregistrés avant de créer un mot de passe. Si Face ID était disponible lors de la première prise privée, le visage enregistré à ce moment est requis pour terminer la configuration. Créez un mot de passe à la première ouverture et sauvegardez les fichiers importants avant de modifier Face ID. Si Face ID était déjà activé et fonctionne encore, déverrouillez la photothèque et touchez la roue dentée pour modifier votre mot de passe. Le code de l’iPhone ne suffit pas. Si aucun de ces moyens ne fonctionne, l’assistance ne peut pas rétablir l’accès. Ne supprimez pas l’app."
+      "Des fichiers privés peuvent être enregistrés avant de créer un mot de passe. Si Face ID était disponible lors de la première prise privée, le visage enregistré à ce moment est requis pour terminer la configuration. Créez un mot de passe à la première ouverture et sauvegardez les fichiers importants avant de modifier Face ID. Si Face ID était déjà activé et fonctionne encore, déverrouillez la photothèque et touchez la roue dentée pour modifier votre mot de passe. Le code de l’appareil ne suffit pas. Si aucun de ces moyens ne fonctionne, l’assistance ne peut pas rétablir l’accès. Ne supprimez pas l’app."
     ],
     [
       "Que se passe-t-il après 20 éléments ?",
@@ -44,7 +44,7 @@
   "privacy": [
     [
       "Politique de confidentialité",
-      "StowCam traite vos fichiers sur votre iPhone. Le développeur RobinCoderZhao ne reçoit via l’app ni le contenu de votre photothèque privée, ni votre mot de passe, ni vos données faciales."
+      "StowCam traite vos fichiers sur votre iPhone ou iPad. Le développeur RobinCoderZhao ne reçoit via l’app ni le contenu de votre photothèque privée, ni votre mot de passe, ni vos données faciales."
     ],
     [
       "Fichiers et autorisations",
@@ -52,7 +52,7 @@
     ],
     [
       "Stockage et accès",
-      "Les fichiers privés, vignettes et métadonnées sont chiffrés sur l’appareil. Le trousseau iOS protège les données d’authentification. Face ID est facultatif. iOS vérifie votre identité sans transmettre de modèle facial à l’app. La photothèque se verrouille dès que vous revenez à la caméra, quittez l’app ou verrouillez l’iPhone."
+      "Les fichiers privés, vignettes et métadonnées sont chiffrés sur l’appareil. Le trousseau iOS protège les données d’authentification. Face ID est facultatif. iOS vérifie votre identité sans transmettre de modèle facial à l’app. La photothèque se verrouille dès que vous revenez à la caméra, quittez l’app ou verrouillez l’appareil."
     ],
     [
       "Conservation et suppression",
@@ -78,7 +78,7 @@
   "terms": [
     [
       "Conditions d’utilisation",
-      "Ces conditions décrivent l’utilisation de StowCam sur iPhone. Le contrat de licence standard d’Apple régit la licence App Store. Ces conditions ne le remplacent pas et ne limitent pas les droits impératifs des consommateurs."
+      "Ces conditions décrivent l’utilisation de StowCam sur iPhone et iPad. Le contrat de licence standard d’Apple régit la licence App Store. Ces conditions ne le remplacent pas et ne limitent pas les droits impératifs des consommateurs."
     ],
     [
       "Contenu et responsabilité",

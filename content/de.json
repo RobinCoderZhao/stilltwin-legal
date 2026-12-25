@@ -34,7 +34,7 @@
     ],
     [
       "Passwort vergessen?",
-      "Private Aufnahmen sind schon vor der Passwortvergabe möglich. War Face ID bei der ersten privaten Aufnahme verfügbar, ist für die Einrichtung das damals registrierte Gesicht erforderlich. Lege beim ersten Öffnen ein Passwort fest und sichere wichtige Dateien, bevor du Face ID änderst. Wenn die zuvor eingerichtete Face ID funktioniert, entsperre die Mediathek und ändere das Passwort über das Zahnradsymbol. Der iPhone-Code allein reicht nicht aus. Ohne beide Methoden kann der Support den Zugang nicht wiederherstellen. Lösche die App nicht."
+      "Private Aufnahmen sind schon vor der Passwortvergabe möglich. War Face ID bei der ersten privaten Aufnahme verfügbar, ist für die Einrichtung das damals registrierte Gesicht erforderlich. Lege beim ersten Öffnen ein Passwort fest und sichere wichtige Dateien, bevor du Face ID änderst. Wenn die zuvor eingerichtete Face ID funktioniert, entsperre die Mediathek und ändere das Passwort über das Zahnradsymbol. Der Gerätecode allein reicht nicht aus. Ohne beide Methoden kann der Support den Zugang nicht wiederherstellen. Lösche die App nicht."
     ],
     [
       "Was passiert bei 20 Einträgen?",
@@ -44,7 +44,7 @@
   "privacy": [
     [
       "Datenschutzerklärung",
-      "StowCam verarbeitet Medien auf deinem iPhone. Der Entwickler RobinCoderZhao erhält über die App weder deine private Mediathek noch dein Passwort oder Gesichtsdaten."
+      "StowCam verarbeitet Medien auf deinem iPhone oder iPad. Der Entwickler RobinCoderZhao erhält über die App weder deine private Mediathek noch dein Passwort oder Gesichtsdaten."
     ],
     [
       "Medien und Berechtigungen",
@@ -78,7 +78,7 @@
   "terms": [
     [
       "Nutzungsbedingungen",
-      "Diese Bedingungen erläutern StowCam für iPhone. Für die App-Store-Lizenz gilt die Standardlizenzvereinbarung von Apple. Diese Bedingungen ersetzen sie nicht und schränken zwingende Verbraucherrechte nicht ein."
+      "Diese Bedingungen erläutern StowCam für iPhone und iPad. Für die App-Store-Lizenz gilt die Standardlizenzvereinbarung von Apple. Diese Bedingungen ersetzen sie nicht und schränken zwingende Verbraucherrechte nicht ein."
     ],
     [
       "Inhalte und Verantwortung",

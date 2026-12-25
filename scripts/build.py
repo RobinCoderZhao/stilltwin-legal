@@ -103,7 +103,7 @@ def render(lang, page, data):
 </div><nav>{nav}</nav></header>
 <main>
 <div class="intro">
-<p class="stamp">iPhone <span> / </span> <time datetime="2026-12-25">{e(data["updated"])}</time></p>
+<p class="stamp">iPhone · iPad <span> / </span> <time datetime="2026-12-25">{e(data["updated"])}</time></p>
 <h1>{e(heading)}</h1><p>{e(intro)}</p>{lead}
 </div>
 {content}
