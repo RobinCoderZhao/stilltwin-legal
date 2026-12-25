@@ -70,7 +70,7 @@ print("Verified all internal links, anchors, contact and alternate languages for
 
 
 def check_remote(key):
-    with urlopen(Request(key, headers={"User-Agent": "StillTwin-Pages-Check/1.0"}), timeout=20) as response:
+    with urlopen(Request(key, headers={"User-Agent": "StowCam-Pages-Check/1.0"}), timeout=20) as response:
         if response.status != 200 or response.read() != files[key]:
             raise RuntimeError(f"Unexpected response for {key}")
     print("200 OK", key, flush=True)

@@ -1,4 +1,4 @@
-"""Build the three static pages for each supported StillTwin language."""
+"""Build the three static pages for each supported StowCam language."""
 from html import escape as e
 from pathlib import Path
 import json
@@ -76,7 +76,7 @@ def render(lang, page, data):
     lead = external(EULA, "Apple Standard EULA") if page == "terms" else ""
     contact = f'''<aside class="contact">
 <h2>{e(data["email"])}</h2>
-<a class="mail" href="mailto:{CONTACT}?subject=StillTwin">{CONTACT} ↗</a>
+<a class="mail" href="mailto:{CONTACT}?subject=StowCam">{CONTACT} ↗</a>
 <p>{e(data["help"])}</p>
 </aside>'''
     content = "\n".join(blocks)
@@ -103,7 +103,7 @@ def render(lang, page, data):
 </div><nav>{nav}</nav></header>
 <main>
 <div class="intro">
-<p class="stamp">iPhone <span> / </span> <time datetime="2026-12-24">{e(data["updated"])}</time></p>
+<p class="stamp">iPhone <span> / </span> <time datetime="2026-12-25">{e(data["updated"])}</time></p>
 <h1>{e(heading)}</h1><p>{e(intro)}</p>{lead}
 </div>
 {content}

@@ -1,28 +1,28 @@
 {
-  "brand": "StillTwin",
+  "brand": "StowCam",
   "language": "Idioma",
   "titles": [
     "Soporte",
     "Política de privacidad",
     "Condiciones de uso"
   ],
-  "updated": "Actualizado el 24 de diciembre de 2026",
+  "updated": "Actualizado el 25 de diciembre de 2026",
   "email": "Contactar por correo",
   "help": "Indica las versiones de la app y de iOS y los pasos para reproducir el problema. No envíes contraseñas ni archivos privados.",
   "choices": "Opciones de privacidad",
   "top": "Volver arriba",
   "support": [
     [
-      "Ayuda de StillTwin",
+      "Ayuda de StowCam",
       "Antes de hacer una foto o grabar un vídeo, elige dónde guardarlo."
     ],
     [
       "¿Dónde se guardan mis capturas?",
-      "Toca el destino en la parte superior. Por omisión, Ambas bibliotecas guarda una copia privada y otra en Fotos. Solo privada omite Fotos. Solo Fotos omite la biblioteca privada. La cámara recuerda tu elección."
+      "Toca los seis puntos junto al disparador para elegir dónde guardar. Por omisión, Ambas bibliotecas guarda una copia privada y otra en Fotos. Solo privada omite Fotos. Solo Fotos omite la biblioteca privada. La cámara recuerda tu elección."
     ],
     [
       "¿Puedo borrar la copia de Fotos?",
-      "Desbloquea StillTwin y comprueba que la foto se abre o que el vídeo se reproduce completo. El archivo privado ya guardado es independiente. Eliminar en Fotos puede afectar a otros dispositivos con Fotos en iCloud. Guarda los archivos importantes en otro dispositivo."
+      "Desbloquea StowCam y comprueba que la foto se abre o que el vídeo se reproduce completo. El archivo privado ya guardado es independiente. Eliminar en Fotos puede afectar a otros dispositivos con Fotos en iCloud. Guarda los archivos importantes en otro dispositivo."
     ],
     [
       "¿Cómo importo y exporto?",
@@ -34,21 +34,21 @@
     ],
     [
       "He olvidado la contraseña",
-      "Si ya activaste Face ID y funciona, abre la biblioteca y toca el engranaje para cambiar la contraseña. El código del iPhone no la desbloquea directamente. Sin ninguno de los dos métodos, no podemos recuperar el acceso. No elimines la app."
+      "Puedes guardar archivos privados antes de crear una contraseña. Si Face ID estaba disponible en la primera captura privada, se necesita el rostro registrado entonces para completar la configuración. Crea una contraseña al abrir la biblioteca por primera vez y haz una copia antes de cambiar Face ID. Si ya activaste Face ID y funciona, abre la biblioteca y toca el engranaje para cambiar la contraseña. El código del iPhone no la desbloquea directamente. Sin ninguno de los dos métodos, no podemos recuperar el acceso. No elimines la app."
     ],
     [
       "¿Qué ocurre al llegar a 20 elementos?",
-      "Las fotos y los vídeos cuentan juntos. Ver y exportar sigue siendo gratis. Puedes eliminar un elemento privado para liberar un espacio o comprar StillTwin Pro una sola vez para quitar el límite. Necesitas espacio en el dispositivo. Toca el indicador de uso y Restaurar compra con la cuenta de Apple original. Los archivos no se restauran."
+      "Las fotos y los vídeos cuentan juntos. Ver y exportar sigue siendo gratis. Puedes eliminar un elemento privado para liberar un espacio o comprar StowCam Pro una sola vez para quitar el límite. Necesitas espacio en el dispositivo. Toca el indicador de uso y Restaurar compra con la cuenta de Apple original. Los archivos no se restauran."
     ]
   ],
   "privacy": [
     [
       "Política de privacidad",
-      "StillTwin procesa los archivos en tu iPhone. El desarrollador RobinCoderZhao no recibe la biblioteca privada, la contraseña ni los datos faciales a través de la app."
+      "StowCam procesa los archivos en tu iPhone. El desarrollador RobinCoderZhao no recibe la biblioteca privada, la contraseña ni los datos faciales a través de la app."
     ],
     [
       "Archivos y permisos",
-      "La cámara permite hacer fotos y vídeos. Sin acceso al micrófono, los vídeos se graban sin sonido. El selector del sistema comparte solo los elementos elegidos. Se solicita permiso para añadir elementos a Fotos cuando hace falta. La app no pide la ubicación. Los archivos importados pueden conservar datos de ubicación y captura al exportarlos."
+      "La cámara permite hacer fotos y vídeos. Sin acceso al micrófono, los vídeos se graban sin sonido. El selector del sistema comparte solo los elementos elegidos. Se solicita permiso para añadir elementos a Fotos cuando hace falta. La app no pide la ubicación. Los archivos importados pueden conservar datos de ubicación y captura al exportarlos. El modo Retrato separa a las personas del fondo en el dispositivo para desenfocarlo, sin identificar a nadie."
     ],
     [
       "Almacenamiento y acceso",
@@ -60,11 +60,11 @@
     ],
     [
       "Tus opciones",
-      "Gestiona los permisos de cámara, micrófono, Fotos y Face ID en Ajustes. Cambia la contraseña o desactiva Face ID en los ajustes de la biblioteca. Usa Seleccionar para exportar o eliminar archivos definitivamente. Las copias en Fotos, Eliminado y Fotos en iCloud se gestionan por separado y no están protegidas por el bloqueo de StillTwin."
+      "Gestiona los permisos de cámara, micrófono, Fotos y Face ID en Ajustes. Cambia la contraseña o desactiva Face ID en los ajustes de la biblioteca. Usa Seleccionar para exportar o eliminar archivos definitivamente. Las copias en Fotos, Eliminado y Fotos en iCloud se gestionan por separado y no están protegidas por el bloqueo de StowCam."
     ],
     [
       "Compras y datos compartidos",
-      "No hay cuenta de StillTwin, publicidad, analítica de terceros ni seguimiento entre apps. La app no sube tu biblioteca a servidores del desarrollador, no vende tus archivos ni los comparte con anunciantes. Apple gestiona el pago. La app comprueba el acceso Pro mediante transacciones verificadas por StoreKit. El desarrollador no recibe datos de tarjeta."
+      "No hay cuenta de StowCam, publicidad, analítica de terceros ni seguimiento entre apps. La app no sube tu biblioteca a servidores del desarrollador, no vende tus archivos ni los comparte con anunciantes. Apple gestiona el pago. La app comprueba el acceso Pro mediante transacciones verificadas por StoreKit. El desarrollador no recibe datos de tarjeta."
     ],
     [
       "Correo y sitio web",
@@ -78,7 +78,7 @@
   "terms": [
     [
       "Condiciones de uso",
-      "Estas condiciones describen el uso de StillTwin para iPhone. El contrato de licencia estándar de Apple rige la licencia de la app en el App Store. Estas condiciones no lo sustituyen ni limitan los derechos obligatorios del consumidor."
+      "Estas condiciones describen el uso de StowCam para iPhone. El contrato de licencia estándar de Apple rige la licencia de la app en el App Store. Estas condiciones no lo sustituyen ni limitan los derechos obligatorios del consumidor."
     ],
     [
       "Tus archivos y tu responsabilidad",
@@ -86,7 +86,7 @@
     ],
     [
       "Destino de los archivos",
-      "Comprueba el destino antes de grabar. Las copias en Fotos pueden verse fuera de StillTwin y sincronizarse con iCloud. Verifica la copia privada antes de eliminar un original. Dos copias en el mismo iPhone no cubren la pérdida del dispositivo."
+      "Comprueba el destino antes de grabar. Las copias en Fotos pueden verse fuera de StowCam y sincronizarse con iCloud. Verifica la copia privada antes de eliminar un original. Dos copias en el mismo iPhone no cubren la pérdida del dispositivo."
     ],
     [
       "Acceso y copias",
@@ -94,7 +94,7 @@
     ],
     [
       "Acceso gratuito y Pro",
-      "Puedes conservar hasta 20 elementos privados gratis. StillTwin Pro elimina ese límite mediante un pago único al precio indicado por Apple. No incluye suscripción, espacio adicional ni almacenamiento en la nube. Apple gestiona los pagos y las solicitudes de reembolso."
+      "Puedes conservar hasta 20 elementos privados gratis. StowCam Pro elimina ese límite mediante un pago único al precio indicado por Apple. No incluye suscripción, espacio adicional ni almacenamiento en la nube. Apple gestiona los pagos y las solicitudes de reembolso."
     ],
     [
       "Restaurar compras",

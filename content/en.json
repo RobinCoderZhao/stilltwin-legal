@@ -1,28 +1,28 @@
 {
-  "brand": "StillTwin",
+  "brand": "StowCam",
   "language": "Language",
   "titles": [
     "Support",
     "Privacy policy",
     "Terms of use"
   ],
-  "updated": "Updated December 24, 2026",
+  "updated": "Updated December 25, 2026",
   "email": "Email support",
   "help": "For support, include the app version, iOS version and steps to reproduce the issue. Please keep your password and private media out of the message.",
   "choices": "Privacy choices",
   "top": "Back to top",
   "support": [
     [
-      "StillTwin support",
+      "StowCam support",
       "Take a photo or record a video. Choose where it stays before you shoot."
     ],
     [
       "Where do my photos and videos go?",
-      "Tap the destination above the viewfinder. Both libraries, the default, keeps one private copy and adds one to Apple Photos. Private only skips Photos. Photos only skips the private library. The camera remembers your choice."
+      "Tap the six dots next to the shutter to choose where to save. Both libraries, the default, keeps one private copy and adds one to Apple Photos. Private only skips Photos. Photos only skips the private library. The camera remembers your choice."
     ],
     [
       "Can I remove a copy from Photos?",
-      "First unlock StillTwin and check that the photo opens or the entire video plays. A successfully saved private file is independent of Photos. Deleting from Photos may affect other devices using iCloud Photos. Export important files to another device before deleting anything."
+      "First unlock StowCam and check that the photo opens or the entire video plays. A successfully saved private file is independent of Photos. Deleting from Photos may affect other devices using iCloud Photos. Export important files to another device before deleting anything."
     ],
     [
       "How do I import or export?",
@@ -34,21 +34,21 @@
     ],
     [
       "I forgot my password. What can I do?",
-      "If Face ID was already enabled and still works, unlock the library and use the gear button to change your password. Your iPhone passcode cannot unlock the library. Without either method, support cannot recover it. Do not delete the app to troubleshoot."
+      "Before you set a password, photos and videos can already be saved privately. If Face ID was available for the first private capture, the enrolled face is required to finish setting up that library. Set your password on the first visit. Back up important files before changing Face ID. If Face ID was already enabled and still works, unlock the library and use the gear button to change your password. Your iPhone passcode cannot unlock the library. Without either method, support cannot recover it. Do not delete the app to troubleshoot."
     ],
     [
       "What happens at 20 items?",
-      "The free limit counts photos and videos together. Exporting and viewing existing files remain free. Free a slot by deleting a private item or buy StillTwin Pro once to remove the count limit. Device storage still applies. Tap the usage indicator and Restore purchase with the same Apple Account to recover Pro, not files."
+      "The free limit counts photos and videos together. Exporting and viewing existing files remain free. Free a slot by deleting a private item or buy StowCam Pro once to remove the count limit. Device storage still applies. Tap the usage indicator and Restore purchase with the same Apple Account to recover Pro, not files."
     ]
   ],
   "privacy": [
     [
       "Privacy policy",
-      "StillTwin processes your media on your iPhone. The developer, RobinCoderZhao, does not receive your private library, password or face data through the app."
+      "StowCam processes your media on your iPhone. The developer, RobinCoderZhao, does not receive your private library, password or face data through the app."
     ],
     [
       "Media and permissions",
-      "Camera access is used for capture and microphone access for video sound. Without the microphone, recording is silent. The system picker shares only the items you select. The app asks for permission to add files to Photos when needed. It does not request your location. Files you select may contain location and capture metadata that can remain in exported copies."
+      "Camera access is used for capture and microphone access for video sound. Without the microphone, recording is silent. The system picker shares only the items you select. The app asks for permission to add files to Photos when needed. It does not request your location. Files you select may contain location and capture metadata that can remain in exported copies. Portrait mode uses on-device subject detection to soften the background. It does not identify people."
     ],
     [
       "Storage and access",
@@ -64,7 +64,7 @@
     ],
     [
       "Purchases and sharing",
-      "No StillTwin account, advertising, third-party analytics or cross-app tracking is used. StillTwin does not upload your library to a developer server, sell it or share it with advertisers. Apple processes purchases. The app reads verified StoreKit transactions to check Pro access. The developer does not receive card details."
+      "No StowCam account, advertising, third-party analytics or cross-app tracking is used. StowCam does not upload your library to a developer server, sell it or share it with advertisers. Apple processes purchases. The app reads verified StoreKit transactions to check Pro access. The developer does not receive card details."
     ],
     [
       "Support and this website",
@@ -78,7 +78,7 @@
   "terms": [
     [
       "Terms of use",
-      "These terms explain how StillTwin works on iPhone. The Apple Standard EULA governs the App Store software license. These terms do not replace it or limit mandatory consumer rights."
+      "These terms explain how StowCam works on iPhone. The Apple Standard EULA governs the App Store software license. These terms do not replace it or limit mandatory consumer rights."
     ],
     [
       "Your media and responsibilities",
@@ -86,14 +86,14 @@
     ],
     [
       "Where files are saved",
-      "Check the destination before recording. Copies in Photos may be visible outside StillTwin and sync through iCloud. Verify the private copy before deleting any original. Two copies on the same phone cannot protect against device loss."
+      "Check the destination before recording. Copies in Photos may be visible outside StowCam and sync through iCloud. Verify the private copy before deleting any original. Two copies on the same phone cannot protect against device loss."
     ],
     [
       "Access and backups",
       "Protect your password and export important files before deleting the app, changing devices or changing Face ID enrollment. The developer cannot recover your password or decrypt your library. Space, format and permissions can affect saving and playback."
     ],
     [
-      "Free access and StillTwin Pro",
+      "Free access and StowCam Pro",
       "Up to 20 private items are included. Pro removes this limit with a one-time purchase at the price shown by Apple. There is no recurring subscription or extra device or cloud storage. Apple handles payment and refund requests."
     ],
     [

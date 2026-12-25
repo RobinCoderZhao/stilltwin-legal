@@ -1,28 +1,28 @@
 {
-  "brand": "StillTwin",
+  "brand": "StowCam",
   "language": "Langue",
   "titles": [
     "Assistance",
     "Politique de confidentialité",
     "Conditions d’utilisation"
   ],
-  "updated": "Mise à jour le 24 décembre 2026",
+  "updated": "Mise à jour le 25 décembre 2026",
   "email": "Écrire à l’assistance",
   "help": "Précisez les versions de l’app et d’iOS et les étapes pour reproduire le problème. N’envoyez ni mot de passe ni fichier privé.",
   "choices": "Choix de confidentialité",
   "top": "Haut de page",
   "support": [
     [
-      "Assistance StillTwin",
+      "Assistance StowCam",
       "Choisissez la destination de vos photos et vidéos avant la prise de vue."
     ],
     [
       "Où sont enregistrées mes prises de vue ?",
-      "Touchez la destination au-dessus du viseur. Par défaut, chaque prise va dans Photos et dans la photothèque privée. « Privée uniquement » ne crée aucune copie dans Photos. « Photos uniquement » ne crée aucune copie privée. L’app mémorise votre choix."
+      "Touchez les six points à côté du déclencheur pour choisir la destination. Par défaut, chaque prise va dans Photos et dans la photothèque privée. « Privée uniquement » ne crée aucune copie dans Photos. « Photos uniquement » ne crée aucune copie privée. L’app mémorise votre choix."
     ],
     [
       "Puis-je effacer la copie dans Photos ?",
-      "Déverrouillez StillTwin et vérifiez que la photo s’ouvre ou que la vidéo se lit en entier. La copie privée enregistrée reste indépendante. Une suppression dans Photos peut se répercuter sur vos autres appareils via Photos iCloud. Conservez les fichiers importants sur un autre appareil."
+      "Déverrouillez StowCam et vérifiez que la photo s’ouvre ou que la vidéo se lit en entier. La copie privée enregistrée reste indépendante. Une suppression dans Photos peut se répercuter sur vos autres appareils via Photos iCloud. Conservez les fichiers importants sur un autre appareil."
     ],
     [
       "Comment importer et exporter ?",
@@ -34,21 +34,21 @@
     ],
     [
       "J’ai oublié mon mot de passe",
-      "Si Face ID était déjà activé et fonctionne encore, déverrouillez la photothèque et touchez la roue dentée pour modifier votre mot de passe. Le code de l’iPhone ne suffit pas. Si aucun de ces moyens ne fonctionne, l’assistance ne peut pas rétablir l’accès. Ne supprimez pas l’app."
+      "Des fichiers privés peuvent être enregistrés avant de créer un mot de passe. Si Face ID était disponible lors de la première prise privée, le visage enregistré à ce moment est requis pour terminer la configuration. Créez un mot de passe à la première ouverture et sauvegardez les fichiers importants avant de modifier Face ID. Si Face ID était déjà activé et fonctionne encore, déverrouillez la photothèque et touchez la roue dentée pour modifier votre mot de passe. Le code de l’iPhone ne suffit pas. Si aucun de ces moyens ne fonctionne, l’assistance ne peut pas rétablir l’accès. Ne supprimez pas l’app."
     ],
     [
       "Que se passe-t-il après 20 éléments ?",
-      "Les photos et vidéos comptent ensemble. La consultation et l’export restent gratuits. Supprimez un élément privé pour libérer une place ou achetez StillTwin Pro une fois pour lever la limite. L’espace de l’appareil reste nécessaire. Touchez l’indicateur d’utilisation puis Restaurer l’achat avec le compte Apple d’origine pour récupérer Pro, pas les fichiers."
+      "Les photos et vidéos comptent ensemble. La consultation et l’export restent gratuits. Supprimez un élément privé pour libérer une place ou achetez StowCam Pro une fois pour lever la limite. L’espace de l’appareil reste nécessaire. Touchez l’indicateur d’utilisation puis Restaurer l’achat avec le compte Apple d’origine pour récupérer Pro, pas les fichiers."
     ]
   ],
   "privacy": [
     [
       "Politique de confidentialité",
-      "StillTwin traite vos fichiers sur votre iPhone. Le développeur RobinCoderZhao ne reçoit via l’app ni le contenu de votre photothèque privée, ni votre mot de passe, ni vos données faciales."
+      "StowCam traite vos fichiers sur votre iPhone. Le développeur RobinCoderZhao ne reçoit via l’app ni le contenu de votre photothèque privée, ni votre mot de passe, ni vos données faciales."
     ],
     [
       "Fichiers et autorisations",
-      "L’app utilise la caméra pour les prises de vue et le micro pour le son. Sans accès au micro, les vidéos sont muettes. Le sélecteur système ne transmet que les éléments choisis. L’autorisation d’ajouter à Photos est demandée au besoin. Aucune autorisation de localisation n’est demandée. Les métadonnées de lieu et de prise de vue peuvent rester dans les copies exportées."
+      "L’app utilise la caméra pour les prises de vue et le micro pour le son. Sans accès au micro, les vidéos sont muettes. Le sélecteur système ne transmet que les éléments choisis. L’autorisation d’ajouter à Photos est demandée au besoin. Aucune autorisation de localisation n’est demandée. Les métadonnées de lieu et de prise de vue peuvent rester dans les copies exportées. Le mode Portrait sépare les personnes de l’arrière-plan sur l’appareil pour le flouter, sans identifier les personnes."
     ],
     [
       "Stockage et accès",
@@ -60,11 +60,11 @@
     ],
     [
       "Vos choix",
-      "Gérez les autorisations de caméra, micro, Photos et Face ID dans Réglages. Modifiez le mot de passe ou désactivez Face ID dans les réglages de la photothèque. Utilisez Sélectionner pour exporter ou supprimer définitivement des éléments. Les copies dans Photos, Suppressions récentes et Photos iCloud se gèrent séparément et ne sont pas protégées par le verrou de StillTwin."
+      "Gérez les autorisations de caméra, micro, Photos et Face ID dans Réglages. Modifiez le mot de passe ou désactivez Face ID dans les réglages de la photothèque. Utilisez Sélectionner pour exporter ou supprimer définitivement des éléments. Les copies dans Photos, Suppressions récentes et Photos iCloud se gèrent séparément et ne sont pas protégées par le verrou de StowCam."
     ],
     [
       "Achats et partage",
-      "Aucun compte StillTwin, publicité, outil d’analyse tiers ni suivi entre apps. L’app ne transmet pas la photothèque à un serveur du développeur, ne vend pas les fichiers et ne les partage pas avec des annonceurs. Apple gère les paiements. L’app vérifie les droits Pro à partir des transactions validées par StoreKit. Le développeur ne reçoit pas les coordonnées bancaires."
+      "Aucun compte StowCam, publicité, outil d’analyse tiers ni suivi entre apps. L’app ne transmet pas la photothèque à un serveur du développeur, ne vend pas les fichiers et ne les partage pas avec des annonceurs. Apple gère les paiements. L’app vérifie les droits Pro à partir des transactions validées par StoreKit. Le développeur ne reçoit pas les coordonnées bancaires."
     ],
     [
       "Courriels et site web",
@@ -78,7 +78,7 @@
   "terms": [
     [
       "Conditions d’utilisation",
-      "Ces conditions décrivent l’utilisation de StillTwin sur iPhone. Le contrat de licence standard d’Apple régit la licence App Store. Ces conditions ne le remplacent pas et ne limitent pas les droits impératifs des consommateurs."
+      "Ces conditions décrivent l’utilisation de StowCam sur iPhone. Le contrat de licence standard d’Apple régit la licence App Store. Ces conditions ne le remplacent pas et ne limitent pas les droits impératifs des consommateurs."
     ],
     [
       "Contenu et responsabilité",
@@ -86,7 +86,7 @@
     ],
     [
       "Destination des fichiers",
-      "Vérifiez la destination avant la prise de vue. Les copies dans Photos peuvent être visibles en dehors de StillTwin et synchronisées via iCloud. Vérifiez la copie privée avant de supprimer un original. Deux copies sur le même appareil ne protègent pas contre sa perte."
+      "Vérifiez la destination avant la prise de vue. Les copies dans Photos peuvent être visibles en dehors de StowCam et synchronisées via iCloud. Vérifiez la copie privée avant de supprimer un original. Deux copies sur le même appareil ne protègent pas contre sa perte."
     ],
     [
       "Accès et sauvegarde",
@@ -94,7 +94,7 @@
     ],
     [
       "Accès gratuit et Pro",
-      "Vous pouvez conserver 20 éléments privés gratuitement. Un achat unique de StillTwin Pro au prix affiché par Apple lève la limite. Il n’y a ni renouvellement automatique, ni espace supplémentaire sur l’appareil, ni stockage dans le nuage. Apple traite les paiements et demandes de remboursement."
+      "Vous pouvez conserver 20 éléments privés gratuitement. Un achat unique de StowCam Pro au prix affiché par Apple lève la limite. Il n’y a ni renouvellement automatique, ni espace supplémentaire sur l’appareil, ni stockage dans le nuage. Apple traite les paiements et demandes de remboursement."
     ],
     [
       "Restaurer l’achat",

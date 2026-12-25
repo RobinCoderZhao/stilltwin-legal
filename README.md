@@ -1,6 +1,6 @@
-# StillTwin · 留帧
+# StowCam · 私摄
 
-Public support, privacy and terms for StillTwin on iPhone. These pages contain no app source, user media or advertising software. For help, contact [414108176@qq.com](mailto:414108176@qq.com?subject=StillTwin). Please do not post private media or passwords in issues.
+Public support, privacy and terms for StowCam on iPhone. These pages contain no app source, user media or advertising software. For help, contact [414108176@qq.com](mailto:414108176@qq.com?subject=StowCam). Please do not post private media or passwords in issues.
 
 ## App Store links
 
