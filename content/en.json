@@ -6,7 +6,7 @@
     "Privacy policy",
     "Terms of use"
   ],
-  "updated": "Updated December 25, 2026",
+  "updated": "Updated December 28, 2026",
   "email": "Email support",
   "help": "For support, include the app version, iOS version and steps to reproduce the issue. Please keep your password and private media out of the message.",
   "choices": "Privacy choices",
@@ -19,6 +19,10 @@
     [
       "Where do my photos and videos go?",
       "Tap the six dots next to the shutter to choose where to save. Both libraries, the default, keeps one private copy and adds one to Apple Photos. Private only skips Photos. Photos only skips the private library. The camera remembers your choice."
+    ],
+    [
+      "Where do copies in Photos go?",
+      "StowCam adds captures and exports to your Personal Library by default. It does not send them to a Shared Library or Shared Album. Photos may show the source app. You and your system settings control later sharing and iCloud sync. For sensitive items, choose Private only and avoid exporting. Copies can include the capture location."
     ],
     [
       "Can I remove a copy from Photos?",
@@ -48,7 +52,7 @@
     ],
     [
       "Media and permissions",
-      "Camera access is used for capture and microphone access for video sound. Without the microphone, recording is silent. The system picker shares only the items you select. The app asks for permission to add files to Photos when needed. It does not request your location. Files you select may contain location and capture metadata that can remain in exported copies. Portrait mode uses on-device subject detection to soften the background. It does not identify people."
+      "Camera access is used for capture and microphone access for video sound. Without the microphone, recording is silent. The system picker shares only the items you select. The app asks for permission to add files to Photos when needed. In versions with Tag location, this option is off by default. Only when you enable it and grant permission does StowCam use location while the camera is open. It writes the available location to new photos and videos. The developer does not receive it. Turning it off does not remove existing tags. Versions without the switch never ask for location access. Files you select may contain location and capture metadata that can remain in exported copies. Portrait mode uses on-device subject detection to soften the background. It does not identify people."
     ],
     [
       "Storage and access",

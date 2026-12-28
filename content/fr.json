@@ -6,7 +6,7 @@
     "Politique de confidentialité",
     "Conditions d’utilisation"
   ],
-  "updated": "Mise à jour le 25 décembre 2026",
+  "updated": "Mise à jour le 28 décembre 2026",
   "email": "Écrire à l’assistance",
   "help": "Précisez les versions de l’app et d’iOS et les étapes pour reproduire le problème. N’envoyez ni mot de passe ni fichier privé.",
   "choices": "Choix de confidentialité",
@@ -19,6 +19,10 @@
     [
       "Où sont enregistrées mes prises de vue ?",
       "Touchez les six points à côté du déclencheur pour choisir la destination. Par défaut, chaque prise va dans Photos et dans la photothèque privée. « Privée uniquement » ne crée aucune copie dans Photos. « Photos uniquement » ne crée aucune copie privée. L’app mémorise votre choix."
+    ],
+    [
+      "Où vont les copies dans Photos ?",
+      "Par défaut, les prises et les exports vont dans la photothèque personnelle. StowCam ne les ajoute pas à une photothèque ou à un album partagé. Photos peut afficher l’app source. Vous et vos réglages système contrôlez le partage ultérieur et la synchronisation iCloud. Pour les contenus sensibles, choisissez « Privée uniquement » sans les exporter. Les copies peuvent inclure le lieu."
     ],
     [
       "Puis-je effacer la copie dans Photos ?",
@@ -48,7 +52,7 @@
     ],
     [
       "Fichiers et autorisations",
-      "L’app utilise la caméra pour les prises de vue et le micro pour le son. Sans accès au micro, les vidéos sont muettes. Le sélecteur système ne transmet que les éléments choisis. L’autorisation d’ajouter à Photos est demandée au besoin. Aucune autorisation de localisation n’est demandée. Les métadonnées de lieu et de prise de vue peuvent rester dans les copies exportées. Le mode Portrait sépare les personnes de l’arrière-plan sur l’appareil pour le flouter, sans identifier les personnes."
+      "L’app utilise la caméra pour les prises de vue et le micro pour le son. Sans accès au micro, les vidéos sont muettes. Le sélecteur système ne transmet que les éléments choisis. L’autorisation d’ajouter à Photos est demandée au besoin. Dans les versions qui la proposent, l’option « Enregistrer le lieu » est désactivée par défaut. Une fois l’option activée et votre autorisation donnée, StowCam accède à la position uniquement quand l’appareil photo est ouvert et l’ajoute aux nouvelles photos et vidéos si elle est disponible. Le développeur ne la reçoit pas. Désactiver l’option ne supprime pas les lieux déjà enregistrés. Les versions sans cette option ne demandent pas la localisation. Les métadonnées de lieu et de prise de vue peuvent rester dans les copies exportées. Le mode Portrait sépare les personnes de l’arrière-plan sur l’appareil pour le flouter, sans identifier les personnes."
     ],
     [
       "Stockage et accès",

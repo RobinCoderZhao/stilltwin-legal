@@ -6,7 +6,7 @@
     "Política de privacidad",
     "Condiciones de uso"
   ],
-  "updated": "Actualizado el 25 de diciembre de 2026",
+  "updated": "Actualizado el 28 de diciembre de 2026",
   "email": "Contactar por correo",
   "help": "Indica las versiones de la app y de iOS y los pasos para reproducir el problema. No envíes contraseñas ni archivos privados.",
   "choices": "Opciones de privacidad",
@@ -19,6 +19,10 @@
     [
       "¿Dónde se guardan mis capturas?",
       "Toca los seis puntos junto al disparador para elegir dónde guardar. Por omisión, Ambas bibliotecas guarda una copia privada y otra en Fotos. Solo privada omite Fotos. Solo Fotos omite la biblioteca privada. La cámara recuerda tu elección."
+    ],
+    [
+      "¿Dónde se guardan las copias en Fotos?",
+      "Las capturas y exportaciones se añaden a la fototeca personal por omisión. StowCam no las añade a fototecas ni álbumes compartidos. Fotos puede mostrar la app de origen. Tú y los ajustes del sistema controláis el uso compartido posterior y la sincronización con iCloud. Para contenido sensible, elige Solo privada y no exportes. Las copias pueden incluir la ubicación."
     ],
     [
       "¿Puedo borrar la copia de Fotos?",
@@ -48,7 +52,7 @@
     ],
     [
       "Archivos y permisos",
-      "La cámara permite hacer fotos y vídeos. Sin acceso al micrófono, los vídeos se graban sin sonido. El selector del sistema comparte solo los elementos elegidos. Se solicita permiso para añadir elementos a Fotos cuando hace falta. La app no pide la ubicación. Los archivos importados pueden conservar datos de ubicación y captura al exportarlos. El modo Retrato separa a las personas del fondo en el dispositivo para desenfocarlo, sin identificar a nadie."
+      "La cámara permite hacer fotos y vídeos. Sin acceso al micrófono, los vídeos se graban sin sonido. El selector del sistema comparte solo los elementos elegidos. Se solicita permiso para añadir elementos a Fotos cuando hace falta. En las versiones que incluyen «Guardar ubicación», la opción está desactivada por omisión. Solo si la activas y das permiso, StowCam usa la ubicación mientras la cámara está abierta y la añade a las nuevas fotos y vídeos si está disponible. El desarrollador no la recibe. Desactivarla no borra los lugares ya guardados. Las versiones sin esta opción no piden la ubicación. Los archivos importados pueden conservar datos de ubicación y captura al exportarlos. El modo Retrato separa a las personas del fondo en el dispositivo para desenfocarlo, sin identificar a nadie."
     ],
     [
       "Almacenamiento y acceso",

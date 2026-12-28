@@ -6,7 +6,7 @@
     "Datenschutz",
     "Nutzungsbedingungen"
   ],
-  "updated": "Stand 25. Dezember 2026",
+  "updated": "Stand 28. Dezember 2026",
   "email": "Support kontaktieren",
   "help": "Nenne bitte die App- und iOS-Version sowie die Schritte zum Problem. Sende keine Passwörter, privaten Fotos oder Videos.",
   "choices": "Datenschutzoptionen",
@@ -19,6 +19,10 @@
     [
       "Wo landen meine Aufnahmen?",
       "Tippe neben dem Auslöser auf die sechs Punkte, um den Speicherort zu wählen. Standardmäßig wird je eine Kopie in „Fotos“ und in der privaten Mediathek gespeichert. „Nur privat“ überspringt „Fotos“. „Nur Fotos“ erstellt keine private Kopie. Die Kamera merkt sich die Auswahl."
+    ],
+    [
+      "Wo landen Kopien in „Fotos“?",
+      "Aufnahmen und Exporte werden standardmäßig zur persönlichen Mediathek hinzugefügt. StowCam legt sie nicht in geteilten Mediatheken oder Alben ab. „Fotos“ kann die Herkunfts-App anzeigen. Späteres Teilen und die iCloud-Synchronisierung hängen von dir und den Systemeinstellungen ab. Bei sensiblen Inhalten „Nur privat“ wählen und nicht exportieren. Kopien können den Aufnahmeort enthalten."
     ],
     [
       "Kann ich die Kopie in „Fotos“ löschen?",
@@ -48,7 +52,7 @@
     ],
     [
       "Medien und Berechtigungen",
-      "Die Kamera dient der Aufnahme und das Mikrofon der Tonaufzeichnung. Ohne Mikrofonzugriff entstehen stumme Videos. Die Systemauswahl übergibt nur ausgewählte Dateien. Die App fragt bei Bedarf nach der Berechtigung zum Hinzufügen zu „Fotos“. Sie fordert keinen Standortzugriff an. Standort und Aufnahmezeit importierter Dateien können beim Export erhalten bleiben. Der Porträtmodus trennt auf dem Gerät Personen vom Hintergrund und zeichnet den Hintergrund weich. Er identifiziert keine Personen."
+      "Die Kamera dient der Aufnahme und das Mikrofon der Tonaufzeichnung. Ohne Mikrofonzugriff entstehen stumme Videos. Die Systemauswahl übergibt nur ausgewählte Dateien. Die App fragt bei Bedarf nach der Berechtigung zum Hinzufügen zu „Fotos“. In Versionen mit der Option „Aufnahmeort sichern“ ist diese standardmäßig aus. Nur wenn du sie einschaltest und den Zugriff erlaubst, nutzt StowCam bei geöffneter Kamera den verfügbaren Standort und speichert ihn in neuen Fotos und Videos. Der Entwickler erhält ihn nicht. Ausschalten entfernt keine vorhandenen Ortsdaten. Versionen ohne diese Option fragen keinen Standort ab. Standort und Aufnahmezeit importierter Dateien können beim Export erhalten bleiben. Der Porträtmodus trennt auf dem Gerät Personen vom Hintergrund und zeichnet den Hintergrund weich. Er identifiziert keine Personen."
     ],
     [
       "Speicherung und Zugriff",
