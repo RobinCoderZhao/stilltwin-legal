@@ -33,6 +33,10 @@
       "Dans la photothèque déverrouillée, touchez + pour choisir des photos ou vidéos. Les originaux restent dans Photos. Les Live Photos sont importées sous forme d’images fixes. Un téléchargement depuis iCloud peut être nécessaire. Ouvrez un élément ou utilisez Sélectionner, puis Enregistrer dans Photos. Des doublons sont possibles."
     ],
     [
+      "Comment exporter les originaux sur un disque ?",
+      "Dans les versions compatibles, branchez un disque accessible en écriture. Déverrouillez la photothèque privée, ouvrez un élément ou touchez Sélectionner. Choisissez Exporter puis Exporter sur disque externe. Sélectionnez un dossier du disque dans Fichiers, confirmez et laissez l’app ouverte jusqu’à la fin de la vérification. L’export individuel est gratuit. Pro permet de tout sélectionner et d’exporter par lot sur disque. Les originaux sont conservés."
+    ],
+    [
       "Que faire si l’enregistrement échoue ?",
       "Vérifiez l’espace libre et l’autorisation d’ajout à Photos dans Réglages. Si seule la copie privée a été enregistrée, réessayez de l’exporter. En cas de doute, vérifiez d’abord Photos."
     ],
@@ -42,7 +46,7 @@
     ],
     [
       "Que se passe-t-il après 20 éléments ?",
-      "Les photos et vidéos comptent ensemble. La consultation et l’export restent gratuits. Supprimez un élément privé pour libérer une place ou achetez StowCam Pro une fois pour lever la limite. L’espace de l’appareil reste nécessaire. Touchez l’indicateur d’utilisation puis Restaurer l’achat avec le compte Apple d’origine pour récupérer Pro, pas les fichiers."
+      "Les photos et vidéos comptent ensemble. La consultation et l’enregistrement dans Photos restent gratuits. Supprimez un élément privé pour libérer une place ou achetez StowCam Pro une fois pour lever la limite. L’espace de l’appareil reste nécessaire. Touchez l’indicateur d’utilisation puis Restaurer l’achat avec le compte Apple d’origine pour récupérer Pro, pas les fichiers."
     ]
   ],
   "privacy": [
@@ -60,7 +64,7 @@
     ],
     [
       "Conservation et suppression",
-      "Les éléments privés restent jusqu’à leur suppression ou celle de l’app. Le dossier privé est exclu des sauvegardes de l’appareil. Les fichiers temporaires de capture, d’import, de lecture et d’export sont supprimés après utilisation ou au prochain démarrage après une interruption. Des entrées du trousseau peuvent subsister après suppression de l’app."
+      "Les éléments privés restent jusqu’à leur suppression ou celle de l’app. Le dossier privé est exclu des sauvegardes de l’appareil. Les fichiers temporaires de capture, d’import, de lecture et d’export sont supprimés après utilisation ou au prochain démarrage après une interruption. Des entrées du trousseau peuvent subsister après suppression de l’app. L’export sur disque écrit directement dans le dossier choisi sans passer par Photos. Les copies ne sont pas protégées par le mot de passe ou le chiffrement de l’app et peuvent inclure le lieu. Un débranchement peut laisser des fichiers partiels non chiffrés. Gardez votre disque en sécurité."
     ],
     [
       "Vos choix",
@@ -98,11 +102,11 @@
     ],
     [
       "Accès gratuit et Pro",
-      "Vous pouvez conserver 20 éléments privés gratuitement. Un achat unique de StowCam Pro au prix affiché par Apple lève la limite. Il n’y a ni renouvellement automatique, ni espace supplémentaire sur l’appareil, ni stockage dans le nuage. Apple traite les paiements et demandes de remboursement."
+      "Vous pouvez conserver 20 éléments privés gratuitement. Un achat unique de StowCam Pro au prix affiché par Apple lève la limite. Il n’y a ni renouvellement automatique, ni espace supplémentaire sur l’appareil, ni stockage dans le nuage. Apple traite les paiements et demandes de remboursement. Dans les versions compatibles, l’export individuel sur disque est gratuit. Pro est nécessaire pour tout sélectionner et exporter par lot sur disque. Attendez la fin de la vérification avant de débrancher le disque."
     ],
     [
       "Restaurer l’achat",
-      "Utilisez le compte Apple ayant servi à l’achat. Seuls les droits Pro valides sont restaurés. Les fichiers ne sont pas récupérés. En cas de révocation ou de remboursement, la limite gratuite s’applique aux nouveaux éléments. Les éléments existants restent consultables, exportables et supprimables après déverrouillage."
+      "Utilisez le compte Apple ayant servi à l’achat. Seuls les droits Pro valides sont restaurés. Les fichiers ne sont pas récupérés. En cas de révocation ou de remboursement, la limite gratuite s’applique aux nouveaux éléments. Après déverrouillage, vous pouvez toujours consulter les éléments, les enregistrer dans Photos et les supprimer. L’export individuel sur disque reste gratuit dans les versions compatibles."
     ]
   ]
 }

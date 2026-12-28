@@ -33,6 +33,10 @@
       "En la biblioteca desbloqueada, toca + y elige fotos o vídeos. Los originales siguen en Fotos. Las Live Photos se importan como imágenes fijas. Puede ser necesario descargar el contenido de iCloud. Abre un archivo o usa Seleccionar y toca Guardar en Fotos. Pueden aparecer duplicados."
     ],
     [
+      "¿Cómo exporto originales a un disco?",
+      "En las versiones compatibles, conecta un disco con permiso de escritura, abre tu biblioteca privada y elige un elemento o toca Seleccionar. Pulsa Exportar y luego Exportar a disco externo. Elige una carpeta del disco en Archivos y confirma. Mantén la app abierta hasta terminar la verificación. Exportar de uno en uno es gratis. Seleccionar todo y exportar en lote al disco requiere Pro. Se conservan los originales."
+    ],
+    [
       "¿Qué hago si falla el guardado?",
       "Comprueba el espacio y el permiso para añadir elementos a Fotos en Ajustes. Si solo se guardó la copia privada, puedes volver a exportarla. Si no conoces el resultado, revisa Fotos primero."
     ],
@@ -42,7 +46,7 @@
     ],
     [
       "¿Qué ocurre al llegar a 20 elementos?",
-      "Las fotos y los vídeos cuentan juntos. Ver y exportar sigue siendo gratis. Puedes eliminar un elemento privado para liberar un espacio o comprar StowCam Pro una sola vez para quitar el límite. Necesitas espacio en el dispositivo. Toca el indicador de uso y Restaurar compra con la cuenta de Apple original. Los archivos no se restauran."
+      "Las fotos y los vídeos cuentan juntos. Ver los archivos y guardarlos en Fotos sigue siendo gratis. Puedes eliminar un elemento privado para liberar un espacio o comprar StowCam Pro una sola vez para quitar el límite. Necesitas espacio en el dispositivo. Toca el indicador de uso y Restaurar compra con la cuenta de Apple original. Los archivos no se restauran."
     ]
   ],
   "privacy": [
@@ -60,7 +64,7 @@
     ],
     [
       "Conservación y eliminación",
-      "Los elementos privados se conservan hasta que los elimines o borres la app. La carpeta privada se excluye de las copias de seguridad del dispositivo. Los archivos temporales de captura, importación, reproducción y exportación se eliminan tras el uso o al abrir de nuevo la app tras una interrupción. Algunas entradas del llavero pueden permanecer al borrar la app."
+      "Los elementos privados se conservan hasta que los elimines o borres la app. La carpeta privada se excluye de las copias de seguridad del dispositivo. Los archivos temporales de captura, importación, reproducción y exportación se eliminan tras el uso o al abrir de nuevo la app tras una interrupción. Algunas entradas del llavero pueden permanecer al borrar la app. La exportación al disco escribe directamente en la carpeta elegida sin usar Fotos. Las copias quedan fuera del cifrado y la contraseña de la app y pueden incluir la ubicación. Una desconexión puede dejar archivos parciales sin cifrar. Protege el disco."
     ],
     [
       "Tus opciones",
@@ -98,11 +102,11 @@
     ],
     [
       "Acceso gratuito y Pro",
-      "Puedes conservar hasta 20 elementos privados gratis. StowCam Pro elimina ese límite mediante un pago único al precio indicado por Apple. No incluye suscripción, espacio adicional ni almacenamiento en la nube. Apple gestiona los pagos y las solicitudes de reembolso."
+      "Puedes conservar hasta 20 elementos privados gratis. StowCam Pro elimina ese límite mediante un pago único al precio indicado por Apple. No incluye suscripción, espacio adicional ni almacenamiento en la nube. Apple gestiona los pagos y las solicitudes de reembolso. En las versiones compatibles puedes exportar un original a la vez al disco gratis. Seleccionar todo y exportar en lote al disco requiere Pro. Espera a que termine la verificación antes de desconectar el disco."
     ],
     [
       "Restaurar compras",
-      "Usa la cuenta de Apple de la compra para restaurar el acceso Pro vigente. No se recuperan archivos. Si se revoca o reembolsa la compra, el límite gratuito vuelve a aplicarse a las nuevas incorporaciones. Tras desbloquear, puedes seguir viendo, exportando o eliminando lo ya guardado."
+      "Usa la cuenta de Apple de la compra para restaurar el acceso Pro vigente. No se recuperan archivos. Si se revoca o reembolsa la compra, el límite gratuito vuelve a aplicarse a las nuevas incorporaciones. Tras desbloquear, puedes seguir viendo los archivos, guardarlos en Fotos y eliminarlos. En las versiones compatibles puedes exportarlos al disco de uno en uno."
     ]
   ]
 }

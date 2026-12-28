@@ -33,6 +33,10 @@
       "Unlock the library and tap + to choose photos and videos. The originals stay in Photos. Live Photos import as still images. An iCloud item may need a download. To export, open an item or tap Select, then Save to Photos. This can create duplicates."
     ],
     [
+      "How do I export originals to a drive?",
+      "In versions with drive export, connect a writable drive, unlock your library and open one item or tap Select. Choose Export, then Export to external drive. Choose a folder on the drive in Files, confirm and keep the app open until verification finishes. One item is free. Select All and batch drive export require Pro. Originals are kept."
+    ],
+    [
       "What if saving fails?",
       "Check free space and the app’s permission to add to Photos in iOS Settings. If only the private copy was saved, open it and use Save to Photos. If the result is uncertain, check Photos first."
     ],
@@ -42,7 +46,7 @@
     ],
     [
       "What happens at 20 items?",
-      "The free limit counts photos and videos together. Exporting and viewing existing files remain free. Free a slot by deleting a private item or buy StowCam Pro once to remove the count limit. Device storage still applies. Tap the usage indicator and Restore purchase with the same Apple Account to recover Pro, not files."
+      "The free limit counts photos and videos together. Viewing and saving to Photos remain free. Free a slot by deleting a private item or buy StowCam Pro once to remove the count limit. Device storage still applies. Tap the usage indicator and Restore purchase with the same Apple Account to recover Pro, not files."
     ]
   ],
   "privacy": [
@@ -60,7 +64,7 @@
     ],
     [
       "Retention and deletion",
-      "Private items stay until you delete them or delete the app. The private library is excluded from device backups by the app. Temporary files used for recording, import, playback and export are cleared after use or on the next launch after interruption. Keychain entries can persist after app removal."
+      "Private items stay until you delete them or delete the app. The private library is excluded from device backups by the app. Temporary files used for recording, import, playback and export are cleared after use or on the next launch after interruption. Keychain entries can persist after app removal. Drive exports go directly to the folder you choose without using Photos. External copies are outside the app’s password and encryption protection and may include location metadata. Disconnecting a drive can leave unencrypted partial files. Keep the drive secure."
     ],
     [
       "Your choices",
@@ -98,11 +102,11 @@
     ],
     [
       "Free access and StowCam Pro",
-      "Up to 20 private items are included. Pro removes this limit with a one-time purchase at the price shown by Apple. There is no recurring subscription or extra device or cloud storage. Apple handles payment and refund requests."
+      "Up to 20 private items are included. Pro removes this limit with a one-time purchase at the price shown by Apple. There is no recurring subscription or extra device or cloud storage. Apple handles payment and refund requests. In versions with external export, one original at a time is free. Select All and batch drive export require an active Pro entitlement. Wait for verification before disconnecting."
     ],
     [
       "Restoring purchases",
-      "Use Restore purchase with the purchasing Apple Account. This restores eligible Pro access only. If the purchase is revoked or refunded, the free limit applies to new private items. Existing items remain available for viewing, export and deletion after you unlock the library."
+      "Use Restore purchase with the purchasing Apple Account. This restores eligible Pro access only. If the purchase is revoked or refunded, the free limit applies to new private items. After unlocking, you can still view, save to Photos and delete existing items. Where supported, you can still export to a drive one item at a time."
     ]
   ]
 }

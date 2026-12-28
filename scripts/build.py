@@ -122,7 +122,7 @@ def render(lang, page, data):
 if __name__ == "__main__":
     for language in LANGS:
         copy = json.loads((ROOT / "content" / f"{language}.json").read_text(encoding="utf-8"))
-        assert [len(copy[k]) for k in PAGES] == [8, 8, 6]
+        assert [len(copy[k]) for k in PAGES] == [9, 8, 6]
         for kind in PAGES:
             render(language, kind, copy)
     print(f"Built {len(LANGS) * len(PAGES)} pages.")

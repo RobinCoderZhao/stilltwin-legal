@@ -33,6 +33,10 @@
       "Tippe in der entsperrten Mediathek auf + und wähle Fotos und Videos aus. Die Originale bleiben in „Fotos“. Live Photos werden als Standbilder importiert. Manchmal ist ein Download aus iCloud nötig. Öffne eine Datei oder tippe auf „Auswählen“ und dann auf „In Fotos sichern“. Duplikate sind möglich."
     ],
     [
+      "Wie exportiere ich Originale auf ein Laufwerk?",
+      "Schließe in unterstützten Versionen ein beschreibbares Laufwerk an und entsperre die private Mediathek. Öffne einen Eintrag oder tippe auf „Auswählen“. Wähle „Exportieren“ und dann „Auf externes Laufwerk exportieren“. Wähle in „Dateien“ einen Ordner auf dem Laufwerk, bestätige und lass die App bis zum Ende der Prüfung geöffnet. Einzelne Exporte sind kostenlos. Für „Alle auswählen“ und den Sammelexport auf Laufwerke ist Pro erforderlich. Die Originale bleiben erhalten."
+    ],
+    [
       "Was tun, wenn das Sichern fehlschlägt?",
       "Prüfe den freien Speicherplatz und die Berechtigung zum Hinzufügen zu „Fotos“ in den iOS-Einstellungen. Ist nur die private Kopie gesichert, kannst du sie erneut exportieren. Prüfe im Zweifel zuerst „Fotos“."
     ],
@@ -42,7 +46,7 @@
     ],
     [
       "Was passiert bei 20 Einträgen?",
-      "Fotos und Videos zählen zusammen. Ansehen und Export bleiben kostenlos. Lösche einen privaten Eintrag oder hebe das Limit durch den einmaligen Kauf von StowCam Pro auf. Freier Gerätespeicher bleibt erforderlich. Tippe auf die Belegungsanzeige und dann auf „Kauf wiederherstellen“. Mit dem ursprünglichen Apple Account erhältst du Pro zurück, aber keine Dateien."
+      "Fotos und Videos zählen zusammen. Ansehen und Sichern in „Fotos“ bleiben kostenlos. Lösche einen privaten Eintrag oder hebe das Limit durch den einmaligen Kauf von StowCam Pro auf. Freier Gerätespeicher bleibt erforderlich. Tippe auf die Belegungsanzeige und dann auf „Kauf wiederherstellen“. Mit dem ursprünglichen Apple Account erhältst du Pro zurück, aber keine Dateien."
     ]
   ],
   "privacy": [
@@ -60,7 +64,7 @@
     ],
     [
       "Aufbewahrung und Löschung",
-      "Private Einträge bleiben erhalten, bis du sie oder die App löschst. Der private Ordner ist von Gerätesicherungen ausgeschlossen. Temporäre Dateien für Aufnahme, Import, Wiedergabe und Export werden nach der Nutzung oder nach einer Unterbrechung beim nächsten Start entfernt. Schlüsselbundeinträge können nach dem Löschen der App bestehen bleiben."
+      "Private Einträge bleiben erhalten, bis du sie oder die App löschst. Der private Ordner ist von Gerätesicherungen ausgeschlossen. Temporäre Dateien für Aufnahme, Import, Wiedergabe und Export werden nach der Nutzung oder nach einer Unterbrechung beim nächsten Start entfernt. Schlüsselbundeinträge können nach dem Löschen der App bestehen bleiben. Die App schreibt direkt in den gewählten Ordner, ohne „Fotos“ zu verwenden. Externe Kopien sind nicht durch Passwort oder Verschlüsselung der App geschützt und können Ortsdaten enthalten. Wird das Laufwerk getrennt, können unverschlüsselte Teildateien zurückbleiben. Bewahre das Laufwerk sicher auf."
     ],
     [
       "Deine Optionen",
@@ -98,11 +102,11 @@
     ],
     [
       "Kostenlose Nutzung und Pro",
-      "Bis zu 20 private Einträge sind kostenlos. Ein einmaliger Kauf von StowCam Pro zum angezeigten Apple-Preis hebt das Limit auf. Es gibt kein Abonnement, keinen zusätzlichen Gerätespeicher und keinen Cloud-Speicher. Apple bearbeitet Zahlungen und Erstattungsanträge."
+      "Bis zu 20 private Einträge sind kostenlos. Ein einmaliger Kauf von StowCam Pro zum angezeigten Apple-Preis hebt das Limit auf. Es gibt kein Abonnement, keinen zusätzlichen Gerätespeicher und keinen Cloud-Speicher. Apple bearbeitet Zahlungen und Erstattungsanträge. In unterstützten Versionen ist der Einzelexport auf ein Laufwerk kostenlos. „Alle auswählen“ und der Sammelexport auf ein Laufwerk erfordern Pro. Trenne das Laufwerk erst nach der Prüfung."
     ],
     [
       "Käufe wiederherstellen",
-      "Mit dem ursprünglichen Apple Account kannst du einen gültigen Pro-Zugang wiederherstellen. Dateien werden dadurch nicht wiederhergestellt. Nach Widerruf oder Erstattung gilt das kostenlose Limit für neue Einträge. Vorhandene Dateien kannst du nach dem Entsperren weiterhin ansehen, exportieren und löschen."
+      "Mit dem ursprünglichen Apple Account kannst du einen gültigen Pro-Zugang wiederherstellen. Dateien werden dadurch nicht wiederhergestellt. Nach Widerruf oder Erstattung gilt das kostenlose Limit für neue Einträge. Du kannst vorhandene Dateien nach dem Entsperren weiterhin ansehen, in „Fotos“ sichern und löschen. In unterstützten Versionen kannst du sie einzeln auf ein Laufwerk exportieren."
     ]
   ]
 }
