@@ -103,7 +103,7 @@ def render(lang, page, data):
 </div><nav>{nav}</nav></header>
 <main>
 <div class="intro">
-<p class="stamp">iPhone · iPad <span> / </span> <time datetime="2026-12-28">{e(data["updated"])}</time></p>
+<p class="stamp">iPhone · iPad <span> / </span> <time datetime="2026-12-29">{e(data["updated"])}</time></p>
 <h1>{e(heading)}</h1><p>{e(intro)}</p>{lead}
 </div>
 {content}
@@ -122,7 +122,7 @@ def render(lang, page, data):
 if __name__ == "__main__":
     for language in LANGS:
         copy = json.loads((ROOT / "content" / f"{language}.json").read_text(encoding="utf-8"))
-        assert [len(copy[k]) for k in PAGES] == [9, 8, 6]
+        assert [len(copy[k]) for k in PAGES] == [10, 8, 6]
         for kind in PAGES:
             render(language, kind, copy)
     print(f"Built {len(LANGS) * len(PAGES)} pages.")

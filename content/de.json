@@ -6,7 +6,7 @@
     "Datenschutz",
     "Nutzungsbedingungen"
   ],
-  "updated": "Stand 28. Dezember 2026",
+  "updated": "Stand 29. Dezember 2026",
   "email": "Support kontaktieren",
   "help": "Nenne bitte die App- und iOS-Version sowie die Schritte zum Problem. Sende keine Passwörter, privaten Fotos oder Videos.",
   "choices": "Datenschutzoptionen",
@@ -29,12 +29,16 @@
       "Entsperre zuerst StowCam und prüfe, ob sich das Bild öffnen oder das Video vollständig abspielen lässt. Eine erfolgreich gesicherte private Datei bleibt unabhängig. Das Löschen in „Fotos“ kann sich über iCloud-Fotos auf weitere Geräte auswirken. Sichere wichtige Dateien zusätzlich auf einem anderen Gerät."
     ],
     [
+      "Wie nehme ich Live Photos auf und spiele sie ab?",
+      "Wähle bei einer unterstützten Version und einem kompatiblen Gerät im Fotomodus eine verfügbare Auflösung von höchstens 12 MP. Tippe auf das Symbol für Live Photos. Die Funktion ist standardmäßig aus. Ist sie aktiviert, wird die Bewegung vor und nach dem Auslösen aufgezeichnet. Den Ton kannst du im Menü mit den sechs Punkten ausschalten. Halte ein Live Photo in der entsperrten Mediathek zum Abspielen gedrückt. In unterstützten Versionen kannst du durch die aktuelle Kategorie wischen und Videos über die Wiedergabetaste starten."
+    ],
+    [
       "Wie importiere und exportiere ich?",
-      "Tippe in der entsperrten Mediathek auf + und wähle Fotos und Videos aus. Die Originale bleiben in „Fotos“. Live Photos werden als Standbilder importiert. Manchmal ist ein Download aus iCloud nötig. Öffne eine Datei oder tippe auf „Auswählen“ und dann auf „In Fotos sichern“. Duplikate sind möglich."
+      "Entsperre die Mediathek und tippe auf +, um Einträge aus „Fotos“ auszuwählen. Die Originale bleiben dort. Unterstützte Versionen importieren das Bild und das zugehörige Video eines Live Photo zusammen. Ältere Versionen importieren nur das Standbild. Falls eine Datei fehlt, lade die Originale bei Bedarf aus iCloud und versuche es erneut. Öffne einen Eintrag oder wähle mehrere aus. Tippe im Exportmenü auf „In Fotos sichern“. Ein vollständiges Live Photo wird als ein Eintrag gesichert. Wiederholte Exporte können Duplikate erzeugen."
     ],
     [
       "Wie exportiere ich Originale auf ein Laufwerk?",
-      "Schließe in unterstützten Versionen ein beschreibbares Laufwerk an und entsperre die private Mediathek. Öffne einen Eintrag oder tippe auf „Auswählen“. Wähle „Exportieren“ und dann „Auf externes Laufwerk exportieren“. Wähle in „Dateien“ einen Ordner auf dem Laufwerk, bestätige und lass die App bis zum Ende der Prüfung geöffnet. Einzelne Exporte sind kostenlos. Für „Alle auswählen“ und den Sammelexport auf Laufwerke ist Pro erforderlich. Die Originale bleiben erhalten."
+      "Schließe in unterstützten Versionen ein beschreibbares Laufwerk an und entsperre die private Mediathek. Öffne einen Eintrag oder tippe auf „Auswählen“. Wähle „Exportieren“ und dann „Auf externes Laufwerk exportieren“. Wähle in „Dateien“ einen Ordner auf dem Laufwerk, bestätige und lass die App bis zum Ende der Prüfung geöffnet. Einzelne Exporte sind kostenlos. Für „Alle auswählen“ und den Sammelexport auf Laufwerke ist Pro erforderlich. Die Originale bleiben erhalten. In unterstützten Versionen erzeugt der Export eines Live Photo auf ein Laufwerk ein Bild und eine MOV-Datei mit demselben Basisnamen. Bewahre beide Dateien zusammen auf."
     ],
     [
       "Was tun, wenn das Sichern fehlschlägt?",
@@ -56,11 +60,11 @@
     ],
     [
       "Medien und Berechtigungen",
-      "Die Kamera dient der Aufnahme und das Mikrofon der Tonaufzeichnung. Ohne Mikrofonzugriff entstehen stumme Videos. Die Systemauswahl übergibt nur ausgewählte Dateien. Die App fragt bei Bedarf nach der Berechtigung zum Hinzufügen zu „Fotos“. In Versionen mit der Option „Aufnahmeort sichern“ ist diese standardmäßig aus. Nur wenn du sie einschaltest und den Zugriff erlaubst, nutzt StowCam bei geöffneter Kamera den verfügbaren Standort und speichert ihn in neuen Fotos und Videos. Der Entwickler erhält ihn nicht. Ausschalten entfernt keine vorhandenen Ortsdaten. Versionen ohne diese Option fragen keinen Standort ab. Standort und Aufnahmezeit importierter Dateien können beim Export erhalten bleiben. Der Porträtmodus trennt auf dem Gerät Personen vom Hintergrund und zeichnet den Hintergrund weich. Er identifiziert keine Personen."
+      "Die Kamera dient der Aufnahme und das Mikrofon der Tonaufzeichnung. Ohne Mikrofonzugriff entstehen stumme Videos. Die Systemauswahl übergibt nur ausgewählte Dateien. Die App fragt bei Bedarf nach der Berechtigung zum Hinzufügen zu „Fotos“. In Versionen mit der Option „Aufnahmeort sichern“ ist diese standardmäßig aus. Nur wenn du sie einschaltest und den Zugriff erlaubst, nutzt StowCam bei geöffneter Kamera den verfügbaren Standort und speichert ihn in neuen Fotos und Videos. Der Entwickler erhält ihn nicht. Ausschalten entfernt keine vorhandenen Ortsdaten. Versionen ohne diese Option fragen keinen Standort ab. Standort und Aufnahmezeit importierter Dateien können beim Export erhalten bleiben. Der Porträtmodus trennt auf dem Gerät Personen vom Hintergrund und zeichnet den Hintergrund weich. Er identifiziert keine Personen. Live Photos ist in unterstützten Versionen standardmäßig ausgeschaltet. Nach dem Einschalten wird die Bewegung vor und nach dem Auslösen aufgenommen. Ton wird nur aufgezeichnet, wenn du die Tonaufnahme für Live Photos aktivierst und das Mikrofon freigibst. Diese Einstellung ändert nichts am Ton normaler Videos."
     ],
     [
       "Speicherung und Zugriff",
-      "Private Dateien, Vorschaubilder und Metadaten werden lokal verschlüsselt. Der iOS-Schlüsselbund schützt die Zugangsdaten. Face ID ist optional. iOS prüft die Identität, ohne die Gesichtsvorlage an die App zu übergeben. Beim Wechsel zur Kamera, Verlassen der App oder Sperren des Geräts wird die Mediathek wieder gesperrt."
+      "Private Dateien, Vorschaubilder und Metadaten werden lokal verschlüsselt. Der iOS-Schlüsselbund schützt die Zugangsdaten. Face ID ist optional. iOS prüft die Identität, ohne die Gesichtsvorlage an die App zu übergeben. Beim Wechsel zur Kamera, Verlassen der App oder Sperren des Geräts wird die Mediathek wieder gesperrt. Bild und Video eines privaten Live Photo werden auf dem Gerät verschlüsselt gespeichert. Unterstützte Versionen entschlüsseln gewöhnliche Videos lokal nach Bedarf in Blöcken. Zur Wiedergabe eines Live Photo können beide Dateien vorübergehend entschlüsselt werden."
     ],
     [
       "Aufbewahrung und Löschung",
@@ -102,7 +106,7 @@
     ],
     [
       "Kostenlose Nutzung und Pro",
-      "Bis zu 20 private Einträge sind kostenlos. Ein einmaliger Kauf von StowCam Pro zum angezeigten Apple-Preis hebt das Limit auf. Es gibt kein Abonnement, keinen zusätzlichen Gerätespeicher und keinen Cloud-Speicher. Apple bearbeitet Zahlungen und Erstattungsanträge. In unterstützten Versionen ist der Einzelexport auf ein Laufwerk kostenlos. „Alle auswählen“ und der Sammelexport auf ein Laufwerk erfordern Pro. Trenne das Laufwerk erst nach der Prüfung."
+      "Bis zu 20 private Einträge sind kostenlos. Ein einmaliger Kauf von StowCam Pro zum angezeigten Apple-Preis hebt das Limit auf. Es gibt kein Abonnement, keinen zusätzlichen Gerätespeicher und keinen Cloud-Speicher. Apple bearbeitet Zahlungen und Erstattungsanträge. In unterstützten Versionen ist der Einzelexport auf ein Laufwerk kostenlos. „Alle auswählen“ und der Sammelexport auf ein Laufwerk erfordern Pro. Trenne das Laufwerk erst nach der Prüfung. In unterstützten Versionen sind Aufnahme, Import und Wiedergabe von Live Photos kostenlos. Ein Live Photo zählt in der Mediathek und beim Export auf ein Laufwerk als ein Eintrag."
     ],
     [
       "Käufe wiederherstellen",

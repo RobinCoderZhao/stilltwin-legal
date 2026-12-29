@@ -6,7 +6,7 @@
     "Privacy policy",
     "Terms of use"
   ],
-  "updated": "Updated December 28, 2026",
+  "updated": "Updated December 29, 2026",
   "email": "Email support",
   "help": "For support, include the app version, iOS version and steps to reproduce the issue. Please keep your password and private media out of the message.",
   "choices": "Privacy choices",
@@ -29,12 +29,16 @@
       "First unlock StowCam and check that the photo opens or the entire video plays. A successfully saved private file is independent of Photos. Deleting from Photos may affect other devices using iCloud Photos. Export important files to another device before deleting anything."
     ],
     [
+      "How do I take and play Live Photos?",
+      "On supported versions and devices, switch to Photo mode, choose an available resolution of 12 MP or less and tap the Live Photo icon. This feature is off by default. It captures motion before and after the shutter press. Use the six-dot menu to turn off Live Photo sound. In the unlocked library, touch and hold a Live Photo to play it. Where supported, swipe through the current category and tap play for ordinary videos."
+    ],
+    [
       "How do I import or export?",
-      "Unlock the library and tap + to choose photos and videos. The originals stay in Photos. Live Photos import as still images. An iCloud item may need a download. To export, open an item or tap Select, then Save to Photos. This can create duplicates."
+      "Unlock the library and tap + to choose items from Photos. The originals stay in Photos. Versions that support Live Photos import the image and its paired video together. Earlier versions import only the still image. If the pair is unavailable, download the originals from iCloud if needed and retry. Open an item or select several, then choose Save to Photos from the export menu. A complete Live Photo saves as one item. Repeated exports may create duplicates."
     ],
     [
       "How do I export originals to a drive?",
-      "In versions with drive export, connect a writable drive, unlock your library and open one item or tap Select. Choose Export, then Export to external drive. Choose a folder on the drive in Files, confirm and keep the app open until verification finishes. One item is free. Select All and batch drive export require Pro. Originals are kept."
+      "In versions with drive export, connect a writable drive, unlock your library and open one item or tap Select. Choose Export, then Export to external drive. Choose a folder on the drive in Files, confirm and keep the app open until verification finishes. One item is free. Select All and batch drive export require Pro. Originals are kept. In versions that support Live Photos, exporting one to a drive writes an image and a MOV video with the same base name. Keep both files together."
     ],
     [
       "What if saving fails?",
@@ -56,11 +60,11 @@
     ],
     [
       "Media and permissions",
-      "Camera access is used for capture and microphone access for video sound. Without the microphone, recording is silent. The system picker shares only the items you select. The app asks for permission to add files to Photos when needed. In versions with Tag location, this option is off by default. Only when you enable it and grant permission does StowCam use location while the camera is open. It writes the available location to new photos and videos. The developer does not receive it. Turning it off does not remove existing tags. Versions without the switch never ask for location access. Files you select may contain location and capture metadata that can remain in exported copies. Portrait mode uses on-device subject detection to soften the background. It does not identify people."
+      "Camera access is used for capture and microphone access for video sound. Without the microphone, recording is silent. The system picker shares only the items you select. The app asks for permission to add files to Photos when needed. In versions with Tag location, this option is off by default. Only when you enable it and grant permission does StowCam use location while the camera is open. It writes the available location to new photos and videos. The developer does not receive it. Turning it off does not remove existing tags. Versions without the switch never ask for location access. Files you select may contain location and capture metadata that can remain in exported copies. Portrait mode uses on-device subject detection to soften the background. It does not identify people. In versions that support Live Photos, capture is off by default. When enabled, it records motion before and after you press the shutter. Recording sound requires both the Live Photo sound setting and microphone permission. Turning off this setting leaves ordinary video recording unchanged."
     ],
     [
       "Storage and access",
-      "Private originals, thumbnails and metadata are encrypted locally. The app uses the iOS Keychain for protected credentials. Face ID is optional. iOS performs the check without giving your facial template to the app. A successful check opens the library until you return to the camera, leave the app or lock the device."
+      "Private originals, thumbnails and metadata are encrypted locally. The app uses the iOS Keychain for protected credentials. Face ID is optional. iOS performs the check without giving your facial template to the app. A successful check opens the library until you return to the camera, leave the app or lock the device. Both parts of a private Live Photo are encrypted on this device. Versions with on-demand playback decrypt ordinary videos locally in chunks. Live Photo playback may temporarily unpack both files."
     ],
     [
       "Retention and deletion",
@@ -102,7 +106,7 @@
     ],
     [
       "Free access and StowCam Pro",
-      "Up to 20 private items are included. Pro removes this limit with a one-time purchase at the price shown by Apple. There is no recurring subscription or extra device or cloud storage. Apple handles payment and refund requests. In versions with external export, one original at a time is free. Select All and batch drive export require an active Pro entitlement. Wait for verification before disconnecting."
+      "Up to 20 private items are included. Pro removes this limit with a one-time purchase at the price shown by Apple. There is no recurring subscription or extra device or cloud storage. Apple handles payment and refund requests. In versions with external export, one original at a time is free. Select All and batch drive export require an active Pro entitlement. Wait for verification before disconnecting. Where supported, capturing, importing and playing Live Photos is free. One Live Photo counts as one library item and as a single item for drive export."
     ],
     [
       "Restoring purchases",

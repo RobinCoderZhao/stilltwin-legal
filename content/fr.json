@@ -6,7 +6,7 @@
     "Politique de confidentialité",
     "Conditions d’utilisation"
   ],
-  "updated": "Mise à jour le 28 décembre 2026",
+  "updated": "Mise à jour le 29 décembre 2026",
   "email": "Écrire à l’assistance",
   "help": "Précisez les versions de l’app et d’iOS et les étapes pour reproduire le problème. N’envoyez ni mot de passe ni fichier privé.",
   "choices": "Choix de confidentialité",
@@ -29,12 +29,16 @@
       "Déverrouillez StowCam et vérifiez que la photo s’ouvre ou que la vidéo se lit en entier. La copie privée enregistrée reste indépendante. Une suppression dans Photos peut se répercuter sur vos autres appareils via Photos iCloud. Conservez les fichiers importants sur un autre appareil."
     ],
     [
+      "Comment prendre et lire une Live Photo ?",
+      "Sur une version et un appareil compatibles, choisissez le mode Photo et une résolution disponible de 12 Mpx ou moins. Touchez l’icône Live Photos. Cette fonction est désactivée par défaut. Elle enregistre le mouvement avant et après le déclenchement. Le menu à six points permet de couper le son. Déverrouillez la photothèque et maintenez le doigt sur une Live Photo pour la lire. Sur les versions compatibles, balayez l’écran pour parcourir la catégorie choisie et touchez le bouton de lecture pour voir une vidéo."
+    ],
+    [
       "Comment importer et exporter ?",
-      "Dans la photothèque déverrouillée, touchez + pour choisir des photos ou vidéos. Les originaux restent dans Photos. Les Live Photos sont importées sous forme d’images fixes. Un téléchargement depuis iCloud peut être nécessaire. Ouvrez un élément ou utilisez Sélectionner, puis Enregistrer dans Photos. Des doublons sont possibles."
+      "Déverrouillez la photothèque et touchez + pour choisir des éléments dans Photos. Les originaux y restent. Les versions compatibles importent ensemble l’image et la vidéo de chaque Live Photo. Les versions antérieures importent uniquement la photo fixe. Si un fichier manque, téléchargez les originaux depuis iCloud si nécessaire et réessayez. Ouvrez un élément ou sélectionnez-en plusieurs, puis choisissez Enregistrer dans Photos dans le menu d’export. Une Live Photo complète est enregistrée comme un seul élément. Des exports répétés peuvent créer des doublons."
     ],
     [
       "Comment exporter les originaux sur un disque ?",
-      "Dans les versions compatibles, branchez un disque accessible en écriture. Déverrouillez la photothèque privée, ouvrez un élément ou touchez Sélectionner. Choisissez Exporter puis Exporter sur disque externe. Sélectionnez un dossier du disque dans Fichiers, confirmez et laissez l’app ouverte jusqu’à la fin de la vérification. L’export individuel est gratuit. Pro permet de tout sélectionner et d’exporter par lot sur disque. Les originaux sont conservés."
+      "Dans les versions compatibles, branchez un disque accessible en écriture. Déverrouillez la photothèque privée, ouvrez un élément ou touchez Sélectionner. Choisissez Exporter puis Exporter sur disque externe. Sélectionnez un dossier du disque dans Fichiers, confirmez et laissez l’app ouverte jusqu’à la fin de la vérification. L’export individuel est gratuit. Pro permet de tout sélectionner et d’exporter par lot sur disque. Les originaux sont conservés. Dans les versions compatibles, l’export d’une Live Photo sur disque crée une image et une vidéo MOV de même nom, avec des extensions différentes. Conservez les deux fichiers ensemble."
     ],
     [
       "Que faire si l’enregistrement échoue ?",
@@ -56,11 +60,11 @@
     ],
     [
       "Fichiers et autorisations",
-      "L’app utilise la caméra pour les prises de vue et le micro pour le son. Sans accès au micro, les vidéos sont muettes. Le sélecteur système ne transmet que les éléments choisis. L’autorisation d’ajouter à Photos est demandée au besoin. Dans les versions qui la proposent, l’option « Enregistrer le lieu » est désactivée par défaut. Une fois l’option activée et votre autorisation donnée, StowCam accède à la position uniquement quand l’appareil photo est ouvert et l’ajoute aux nouvelles photos et vidéos si elle est disponible. Le développeur ne la reçoit pas. Désactiver l’option ne supprime pas les lieux déjà enregistrés. Les versions sans cette option ne demandent pas la localisation. Les métadonnées de lieu et de prise de vue peuvent rester dans les copies exportées. Le mode Portrait sépare les personnes de l’arrière-plan sur l’appareil pour le flouter, sans identifier les personnes."
+      "L’app utilise la caméra pour les prises de vue et le micro pour le son. Sans accès au micro, les vidéos sont muettes. Le sélecteur système ne transmet que les éléments choisis. L’autorisation d’ajouter à Photos est demandée au besoin. Dans les versions qui la proposent, l’option « Enregistrer le lieu » est désactivée par défaut. Une fois l’option activée et votre autorisation donnée, StowCam accède à la position uniquement quand l’appareil photo est ouvert et l’ajoute aux nouvelles photos et vidéos si elle est disponible. Le développeur ne la reçoit pas. Désactiver l’option ne supprime pas les lieux déjà enregistrés. Les versions sans cette option ne demandent pas la localisation. Les métadonnées de lieu et de prise de vue peuvent rester dans les copies exportées. Le mode Portrait sépare les personnes de l’arrière-plan sur l’appareil pour le flouter, sans identifier les personnes. Dans les versions compatibles, Live Photos est désactivé par défaut. Une fois activé, il enregistre le mouvement avant et après le déclenchement. Le son n’est enregistré que si vous activez le son des Live Photos et autorisez l’accès au micro. Ce réglage ne modifie pas le son des vidéos ordinaires."
     ],
     [
       "Stockage et accès",
-      "Les fichiers privés, vignettes et métadonnées sont chiffrés sur l’appareil. Le trousseau iOS protège les données d’authentification. Face ID est facultatif. iOS vérifie votre identité sans transmettre de modèle facial à l’app. La photothèque se verrouille dès que vous revenez à la caméra, quittez l’app ou verrouillez l’appareil."
+      "Les fichiers privés, vignettes et métadonnées sont chiffrés sur l’appareil. Le trousseau iOS protège les données d’authentification. Face ID est facultatif. iOS vérifie votre identité sans transmettre de modèle facial à l’app. La photothèque se verrouille dès que vous revenez à la caméra, quittez l’app ou verrouillez l’appareil. L’image et la vidéo d’une Live Photo privée sont chiffrées sur l’appareil. Les versions compatibles déchiffrent les vidéos ordinaires par blocs sur l’appareil, selon les besoins. La lecture d’une Live Photo peut nécessiter le déchiffrement temporaire des deux fichiers."
     ],
     [
       "Conservation et suppression",
@@ -102,7 +106,7 @@
     ],
     [
       "Accès gratuit et Pro",
-      "Vous pouvez conserver 20 éléments privés gratuitement. Un achat unique de StowCam Pro au prix affiché par Apple lève la limite. Il n’y a ni renouvellement automatique, ni espace supplémentaire sur l’appareil, ni stockage dans le nuage. Apple traite les paiements et demandes de remboursement. Dans les versions compatibles, l’export individuel sur disque est gratuit. Pro est nécessaire pour tout sélectionner et exporter par lot sur disque. Attendez la fin de la vérification avant de débrancher le disque."
+      "Vous pouvez conserver 20 éléments privés gratuitement. Un achat unique de StowCam Pro au prix affiché par Apple lève la limite. Il n’y a ni renouvellement automatique, ni espace supplémentaire sur l’appareil, ni stockage dans le nuage. Apple traite les paiements et demandes de remboursement. Dans les versions compatibles, l’export individuel sur disque est gratuit. Pro est nécessaire pour tout sélectionner et exporter par lot sur disque. Attendez la fin de la vérification avant de débrancher le disque. Dans les versions compatibles, la prise de vue, l’import et la lecture des Live Photos sont gratuits. Une Live Photo compte pour un élément dans la photothèque et lors de l’export sur disque."
     ],
     [
       "Restaurer l’achat",

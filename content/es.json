@@ -6,7 +6,7 @@
     "Política de privacidad",
     "Condiciones de uso"
   ],
-  "updated": "Actualizado el 28 de diciembre de 2026",
+  "updated": "Actualizado el 29 de diciembre de 2026",
   "email": "Contactar por correo",
   "help": "Indica las versiones de la app y de iOS y los pasos para reproducir el problema. No envíes contraseñas ni archivos privados.",
   "choices": "Opciones de privacidad",
@@ -29,12 +29,16 @@
       "Desbloquea StowCam y comprueba que la foto se abre o que el vídeo se reproduce completo. El archivo privado ya guardado es independiente. Eliminar en Fotos puede afectar a otros dispositivos con Fotos en iCloud. Guarda los archivos importantes en otro dispositivo."
     ],
     [
+      "¿Cómo hago y reproduzco Live Photos?",
+      "En versiones y dispositivos compatibles, elige el modo Foto y una resolución disponible de 12 MP o menos y toca el icono de Live Photos. Esta función viene desactivada. Al activarla se graba el movimiento antes y después de la toma. Puedes desactivar el sonido en el menú de seis puntos. En la biblioteca desbloqueada, mantén pulsada una Live Photo para reproducirla. En versiones compatibles, desliza el dedo para recorrer la categoría actual y toca el botón de reproducción para ver un vídeo."
+    ],
+    [
       "¿Cómo importo y exporto?",
-      "En la biblioteca desbloqueada, toca + y elige fotos o vídeos. Los originales siguen en Fotos. Las Live Photos se importan como imágenes fijas. Puede ser necesario descargar el contenido de iCloud. Abre un archivo o usa Seleccionar y toca Guardar en Fotos. Pueden aparecer duplicados."
+      "Desbloquea la biblioteca y toca + para elegir elementos de Fotos. Los originales siguen en Fotos. Las versiones compatibles importan la imagen y el vídeo de cada Live Photo juntos. Las versiones anteriores solo importan la foto fija. Si falta parte del par, descarga los originales de iCloud si es necesario e inténtalo de nuevo. Abre un elemento o selecciona varios y elige Guardar en Fotos en el menú de exportación. Una Live Photo completa se guarda como un elemento. Repetir la exportación puede crear duplicados."
     ],
     [
       "¿Cómo exporto originales a un disco?",
-      "En las versiones compatibles, conecta un disco con permiso de escritura, abre tu biblioteca privada y elige un elemento o toca Seleccionar. Pulsa Exportar y luego Exportar a disco externo. Elige una carpeta del disco en Archivos y confirma. Mantén la app abierta hasta terminar la verificación. Exportar de uno en uno es gratis. Seleccionar todo y exportar en lote al disco requiere Pro. Se conservan los originales."
+      "En las versiones compatibles, conecta un disco con permiso de escritura, abre tu biblioteca privada y elige un elemento o toca Seleccionar. Pulsa Exportar y luego Exportar a disco externo. Elige una carpeta del disco en Archivos y confirma. Mantén la app abierta hasta terminar la verificación. Exportar de uno en uno es gratis. Seleccionar todo y exportar en lote al disco requiere Pro. Se conservan los originales. En versiones compatibles, al exportar una Live Photo al disco se crean dos archivos con el mismo nombre base, una imagen y un vídeo MOV. Consérvalos juntos."
     ],
     [
       "¿Qué hago si falla el guardado?",
@@ -56,11 +60,11 @@
     ],
     [
       "Archivos y permisos",
-      "La cámara permite hacer fotos y vídeos. Sin acceso al micrófono, los vídeos se graban sin sonido. El selector del sistema comparte solo los elementos elegidos. Se solicita permiso para añadir elementos a Fotos cuando hace falta. En las versiones que incluyen «Guardar ubicación», la opción está desactivada por omisión. Solo si la activas y das permiso, StowCam usa la ubicación mientras la cámara está abierta y la añade a las nuevas fotos y vídeos si está disponible. El desarrollador no la recibe. Desactivarla no borra los lugares ya guardados. Las versiones sin esta opción no piden la ubicación. Los archivos importados pueden conservar datos de ubicación y captura al exportarlos. El modo Retrato separa a las personas del fondo en el dispositivo para desenfocarlo, sin identificar a nadie."
+      "La cámara permite hacer fotos y vídeos. Sin acceso al micrófono, los vídeos se graban sin sonido. El selector del sistema comparte solo los elementos elegidos. Se solicita permiso para añadir elementos a Fotos cuando hace falta. En las versiones que incluyen «Guardar ubicación», la opción está desactivada por omisión. Solo si la activas y das permiso, StowCam usa la ubicación mientras la cámara está abierta y la añade a las nuevas fotos y vídeos si está disponible. El desarrollador no la recibe. Desactivarla no borra los lugares ya guardados. Las versiones sin esta opción no piden la ubicación. Los archivos importados pueden conservar datos de ubicación y captura al exportarlos. El modo Retrato separa a las personas del fondo en el dispositivo para desenfocarlo, sin identificar a nadie. En versiones compatibles, Live Photos viene desactivado. Al activarlo se graba el movimiento antes y después de la toma. Solo se graba audio si activas el sonido de las Live Photos y permites el acceso al micrófono. Esta opción no afecta a los vídeos normales."
     ],
     [
       "Almacenamiento y acceso",
-      "Los archivos privados, las miniaturas y los metadatos se cifran en el dispositivo. El llavero de iOS protege las credenciales. Face ID es opcional. iOS realiza la verificación sin entregar la plantilla facial a la app. La biblioteca se bloquea al volver a la cámara, salir de la app o bloquear el dispositivo."
+      "Los archivos privados, las miniaturas y los metadatos se cifran en el dispositivo. El llavero de iOS protege las credenciales. Face ID es opcional. iOS realiza la verificación sin entregar la plantilla facial a la app. La biblioteca se bloquea al volver a la cámara, salir de la app o bloquear el dispositivo. La imagen y el vídeo de cada Live Photo privada se guardan cifrados en el dispositivo. En versiones compatibles, los vídeos normales se descifran en el dispositivo por bloques según sea necesario. Al reproducir una Live Photo, la app puede descifrar ambos archivos temporalmente."
     ],
     [
       "Conservación y eliminación",
@@ -102,7 +106,7 @@
     ],
     [
       "Acceso gratuito y Pro",
-      "Puedes conservar hasta 20 elementos privados gratis. StowCam Pro elimina ese límite mediante un pago único al precio indicado por Apple. No incluye suscripción, espacio adicional ni almacenamiento en la nube. Apple gestiona los pagos y las solicitudes de reembolso. En las versiones compatibles puedes exportar un original a la vez al disco gratis. Seleccionar todo y exportar en lote al disco requiere Pro. Espera a que termine la verificación antes de desconectar el disco."
+      "Puedes conservar hasta 20 elementos privados gratis. StowCam Pro elimina ese límite mediante un pago único al precio indicado por Apple. No incluye suscripción, espacio adicional ni almacenamiento en la nube. Apple gestiona los pagos y las solicitudes de reembolso. En las versiones compatibles puedes exportar un original a la vez al disco gratis. Seleccionar todo y exportar en lote al disco requiere Pro. Espera a que termine la verificación antes de desconectar el disco. En versiones compatibles, hacer, importar y reproducir Live Photos es gratis. Cada Live Photo cuenta como un elemento en la biblioteca y al exportarla al disco."
     ],
     [
       "Restaurar compras",
