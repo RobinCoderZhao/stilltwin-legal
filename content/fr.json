@@ -42,11 +42,11 @@
     ],
     [
       "Que faire si l’enregistrement échoue ?",
-      "Vérifiez l’espace libre et l’autorisation d’ajout à Photos dans Réglages. Si seule la copie privée a été enregistrée, réessayez de l’exporter. En cas de doute, vérifiez d’abord Photos."
+      "Conservez toute copie existante, surtout si la seule se trouve dans Photos. Vérifiez l’espace libre et l’autorisation d’ajouter des éléments à Photos dans Réglages. Si la rubrique « Enregistrements en attente » apparaît dans les réglages de l’appareil photo, vous pouvez y réessayer. Si seule la copie privée a été enregistrée, déverrouillez la photothèque et touchez « Enregistrer dans Photos ». En cas de doute, vérifiez d’abord Photos."
     ],
     [
       "J’ai oublié mon mot de passe",
-      "Des fichiers privés peuvent être enregistrés avant de créer un mot de passe. Si Face ID était disponible lors de la première prise privée, le visage enregistré à ce moment est requis pour terminer la configuration. Créez un mot de passe à la première ouverture et sauvegardez les fichiers importants avant de modifier Face ID. Si Face ID était déjà activé et fonctionne encore, déverrouillez la photothèque et touchez la roue dentée pour modifier votre mot de passe. Le code de l’appareil ne suffit pas. Si aucun de ces moyens ne fonctionne, l’assistance ne peut pas rétablir l’accès. Ne supprimez pas l’app."
+      "Si vous avez activé Face ID et qu’il fonctionne encore, déverrouillez la photothèque et touchez la roue dentée pour modifier votre mot de passe. Le code de l’appareil ne déverrouille pas la photothèque privée. Sans Face ID ni mot de passe, l’assistance ne peut pas rétablir l’accès. Ne supprimez pas l’app, car cela effacerait la photothèque privée de cet appareil. Les versions récentes exigent un mot de passe avant la première prise de vue privée. Les anciennes versions pouvaient déjà contenir des fichiers privés sans mot de passe. Créez-en un à la première ouverture de la photothèque. Si Face ID était disponible lors de la première prise de vue privée, le visage enregistré à ce moment-là est requis pour terminer la configuration. Sauvegardez les fichiers importants avant de modifier Face ID."
     ],
     [
       "Que se passe-t-il après 20 éléments ?",

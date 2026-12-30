@@ -1,0 +1,16 @@
+:root { --side: 74px }
+html,body { width:1200px; height:630px; overflow:hidden }
+header { position:absolute;top:145px;left:74px;border:0;background:transparent }
+.bar { margin:0;min-height:0;width:auto }
+.bar .brand { font-size:32px;letter-spacing:-.04em;gap:14px }
+.bar .brand img { width:56px;height:56px }
+.bar nav,.actions,.lead,.hero-buttons,.soon,.strip,.section,footer { display:none }
+.hero-inner { width:1052px;padding:0;min-height:630px }
+.hero-copy {display:flex;flex-direction:column;padding-top:89px}
+.eyebrow { order:2;font-size:21px;letter-spacing:0;color:#ddd }
+.eyebrow .glyph { color:var(--gold);width:29px;height:29px }
+.hero-copy h1 { font-size:66px;line-height:1.12;letter-spacing:-.06em;margin:0 0 32px }
+.hero-copy:lang(en) h1 {font-size:62px}
+.hero-copy:is(:lang(ja),:lang(zh)) h1 {font-size:66px;line-height:1.21}
+.hero-copy:lang(ko) h1 {font-size:58px;line-height:1.24}
+.devices {width:99%}

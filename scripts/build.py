@@ -1,6 +1,7 @@
 """Build the three static pages for each supported StowCam language."""
 from html import escape as e
 from pathlib import Path
+from home import home
 import json
 import posixpath
 
@@ -52,26 +53,31 @@ def render(lang, page, data):
         f'<a lang="{tag(k)}" hreflang="{tag(k)}" href="{link(page,k)}">{name}</a>'
         for k, name in LANGS.items() if k != lang
     )
-    nav = "".join(
-        f'<a href="{link(k)}"' + (' aria-current="page"' if k == page else '') + f'>{e(label)}</a>'
-        for k, label in zip(PAGES, data["titles"])
-    )
+    if page == "support":
+        product = json.loads((ROOT / "content" / "home" / f"{lang}.json").read_text(encoding="utf-8"))
+        html = home(lang, tag(lang), LANGS[lang], BASE, url("en", page), url(lang, page),
+                    alternates, choices, link, rel, data, product, CONTACT)
+        target.write_text(html, encoding="utf-8")
+        return
+
+    def nav_link(kind, label):
+        dest = link(kind) + ("#support" if kind == "support" else "")
+        current = ' aria-current="page"' if kind == page else ""
+        return f'<a href="{dest}"{current}>{e(label)}</a>'
+
+    nav = "".join(nav_link(k, label) for k, label in zip(PAGES, data["titles"]))
     (heading, intro), *sections = data[page]
     blocks = []
     for i, (question, answer) in enumerate(sections, 1):
-        if page == "support":
-            expanded = " open" if i == 1 else ""
-            blocks.append(f'<details class="answer"{expanded}><summary>{e(question)}</summary><p>{e(answer)}</p></details>')
-        else:
-            anchor = "choices" if page == "privacy" and i == 4 else f"section-{i}"
-            more = ""
-            if page == "privacy" and i == 5:
-                more = external(PRIVACY, "Apple · " + data["titles"][1])
-            elif page == "privacy" and i == 6:
-                more = external(HOST, "GitHub Pages")
-            elif page == "terms" and i == 4:
-                more = external(REFUND, "reportaproblem.apple.com")
-            blocks.append(f'<section id="{anchor}"><h2>{e(question)}</h2><p>{e(answer)}</p>{more}</section>')
+        anchor = "choices" if page == "privacy" and i == 4 else f"section-{i}"
+        more = ""
+        if page == "privacy" and i == 5:
+            more = external(PRIVACY, "Apple · " + data["titles"][1])
+        elif page == "privacy" and i == 6:
+            more = external(HOST, "GitHub Pages")
+        elif page == "terms" and i == 4:
+            more = external(REFUND, "reportaproblem.apple.com")
+        blocks.append(f'<section id="{anchor}"><h2>{e(question)}</h2><p>{e(answer)}</p>{more}</section>')
 
     lead = external(EULA, "Apple Standard EULA") if page == "terms" else ""
     contact = f'''<aside class="contact">
@@ -80,7 +86,7 @@ def render(lang, page, data):
 <p>{e(data["help"])}</p>
 </aside>'''
     content = "\n".join(blocks)
-    content = contact + content if page == "support" else content + contact
+    content += contact
     html = f'''<!doctype html>
 <html lang="{tag(lang)}">
 <head>
@@ -125,4 +131,10 @@ if __name__ == "__main__":
         assert [len(copy[k]) for k in PAGES] == [10, 8, 6]
         for kind in PAGES:
             render(language, kind, copy)
+    urls = [url(k, page) for k in LANGS for page in PAGES]
+    (ROOT / "sitemap.txt").write_text("\n".join(urls) + "\n", encoding="utf-8")
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    xml.extend(f'  <url><loc>{e(value)}</loc></url>' for value in urls)
+    (ROOT / "sitemap.xml").write_text("\n".join(xml) + "\n</urlset>\n", encoding="utf-8")
     print(f"Built {len(LANGS) * len(PAGES)} pages.")

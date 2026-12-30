@@ -42,11 +42,11 @@
     ],
     [
       "¿Qué hago si falla el guardado?",
-      "Comprueba el espacio y el permiso para añadir elementos a Fotos en Ajustes. Si solo se guardó la copia privada, puedes volver a exportarla. Si no conoces el resultado, revisa Fotos primero."
+      "Conserva las copias que tengas, sobre todo si la única está en Fotos. Comprueba el espacio libre y el permiso para añadir elementos a Fotos en Ajustes. Si ves «Pendientes de guardar» en los ajustes de la cámara, puedes volver a intentarlo allí. Si solo se guardó la copia privada, desbloquea la biblioteca y toca «Guardar en Fotos». En caso de duda, comprueba primero si ya está en Fotos."
     ],
     [
       "He olvidado la contraseña",
-      "Puedes guardar archivos privados antes de crear una contraseña. Si Face ID estaba disponible en la primera captura privada, se necesita el rostro registrado entonces para completar la configuración. Crea una contraseña al abrir la biblioteca por primera vez y haz una copia antes de cambiar Face ID. Si ya activaste Face ID y funciona, abre la biblioteca y toca el engranaje para cambiar la contraseña. El código del dispositivo no la desbloquea directamente. Sin ninguno de los dos métodos, no podemos recuperar el acceso. No elimines la app."
+      "Si activaste Face ID y sigue funcionando, desbloquea la biblioteca y toca el engranaje para cambiar la contraseña. El código del dispositivo no desbloquea la biblioteca privada. Sin Face ID ni contraseña, no podemos restablecer el acceso. No elimines la app, ya que también se borraría la biblioteca privada del dispositivo. Las versiones recientes piden una contraseña antes de la primera captura privada. Las anteriores podían guardar archivos privados antes de crearla. En ese caso, créala al abrir la biblioteca por primera vez. Si Face ID estaba disponible en la primera captura privada, necesitarás el rostro registrado entonces para completar la configuración. Haz una copia de los archivos importantes antes de cambiar Face ID."
     ],
     [
       "¿Qué ocurre al llegar a 20 elementos?",

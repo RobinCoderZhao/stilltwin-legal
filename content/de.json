@@ -42,11 +42,11 @@
     ],
     [
       "Was tun, wenn das Sichern fehlschlägt?",
-      "Prüfe den freien Speicherplatz und die Berechtigung zum Hinzufügen zu „Fotos“ in den iOS-Einstellungen. Ist nur die private Kopie gesichert, kannst du sie erneut exportieren. Prüfe im Zweifel zuerst „Fotos“."
+      "Behalte alle vorhandenen Kopien, besonders wenn die einzige in „Fotos“ liegt. Prüfe den freien Speicherplatz und in den Einstellungen die Berechtigung zum Hinzufügen zu „Fotos“. Wenn du in den Kameraeinstellungen „Ausstehende Sicherungen“ siehst, kannst du es dort erneut versuchen. Liegt nur eine private Kopie vor, entsperre die Mediathek und wähle „In ‚Fotos‘ sichern“. Prüfe im Zweifel zuerst, ob die Aufnahme schon in „Fotos“ ist."
     ],
     [
       "Passwort vergessen?",
-      "Private Aufnahmen sind schon vor der Passwortvergabe möglich. War Face ID bei der ersten privaten Aufnahme verfügbar, ist für die Einrichtung das damals registrierte Gesicht erforderlich. Lege beim ersten Öffnen ein Passwort fest und sichere wichtige Dateien, bevor du Face ID änderst. Wenn die zuvor eingerichtete Face ID funktioniert, entsperre die Mediathek und ändere das Passwort über das Zahnradsymbol. Der Gerätecode allein reicht nicht aus. Ohne beide Methoden kann der Support den Zugang nicht wiederherstellen. Lösche die App nicht."
+      "Wenn du Face ID aktiviert hast und es noch funktioniert, entsperre die Mediathek und ändere das Passwort über das Zahnrad. Der Gerätecode entsperrt die private Mediathek nicht. Ohne Face ID und App-Passwort kann auch der Support den Zugang nicht wiederherstellen. Lösche die App nicht, sonst wird die private Mediathek auf dem Gerät gelöscht. Neuere Versionen verlangen vor der ersten privaten Aufnahme ein App-Passwort. Ältere Versionen konnten bereits vorher private Dateien speichern. Lege dann beim ersten Öffnen der Mediathek ein Passwort fest. War Face ID bei der ersten privaten Aufnahme verfügbar, brauchst du für die Einrichtung das damals registrierte Gesicht. Sichere wichtige Dateien, bevor du Face ID änderst."
     ],
     [
       "Was passiert bei 20 Einträgen?",
